@@ -1,0 +1,23 @@
+{
+  "validation_count": 2500,
+  "test_count": 2625,
+  "exact_test_matches": 2576,
+  "checkpoint_sha256": "e3169bf91b073cb5becc14a6f81955aa13bbd5e9dcb1559750d3ecf57828042d",
+  "submitted_sha256": "709bb97d29cc5aa7c76d6d57a59bb4d397c5597e59e636063b189dccfb960346",
+  "validation_result": {
+    "seconds": 17.78099999999995,
+    "sha256": "5c60f4eaf9aecda0a5bcd48d4533227489ad5776de6c5a38a37fea136e4354b8",
+    "split": "Validation",
+    "mean_cosine": 0.743618369102478,
+    "recorded_mean": 0.74355245,
+    "difference": 6.591910247799593e-05
+  },
+  "test_result": {
+    "seconds": 755.9999999999998,
+    "sha256": "c3994b03dbbe4f9f2aecd0d4048d14252c88646b049f0446a9d0eea4ca749118",
+    "split": "Test",
+    "matching": 2576,
+    "different": 49,
+    "submitted_sha256": "709bb97d29cc5aa7c76d6d57a59bb4d397c5597e59e636063b189dccfb960346"
+  }
+}

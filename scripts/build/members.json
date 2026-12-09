@@ -1,0 +1,21 @@
+{
+  "_note": "Group 1. Approved wording (verbatim). Order: Senhao MA, Bokang GAO, Buwei SHENG.",
+  "group_id": "1",
+  "members": [
+    {
+      "name": "Senhao MA",
+      "sid": "50034001",
+      "contribution": "Initiated the project: surveyed the course requirements and the captioning literature, built the base model architecture and training algorithm, set up the pretrained image backbones, prepared the training data, and ran the first full training runs. He then iterated on the architecture and optimisation recipe against validation performance, raising mean validation similarity from 0.54 to 0.695. In the final stage he carried out the code-execution and reproducibility checks of the submitted system."
+    },
+    {
+      "name": "Bokang GAO",
+      "sid": "50035017",
+      "contribution": "Took over the project at a validation similarity of 0.695 and provided the server compute that relieved the limited local hardware, which allowed the later experiments to run at scale. He continued to revise the model algorithm and architecture in successive iterations, raising the mean validation similarity to the reported 0.7436. In the writing stage he produced the first version of the report to the required structure and revised the figures it contains."
+    },
+    {
+      "name": "Buwei SHENG",
+      "sid": "50034130",
+      "contribution": "Contributed most of the ideas for improving the model during the training stage, which guided the architecture and decoding changes that were tested in the experiments. For the report he checked the content and figures of the first draft, designed the overall pipeline figure, reorganised the structure of the paper, and polished the language across several revision rounds, producing the final version of the report."
+    }
+  ]
+}

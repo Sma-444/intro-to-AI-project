@@ -1,0 +1,15 @@
+{
+  "n": 2500,
+  "mean": 0.7436184001274407,
+  "sd": 0.18461512456379395,
+  "standard_error": 0.003692302491275879,
+  "ci95": [
+    0.7361085998053848,
+    0.7507804679858125
+  ],
+  "bootstrap_replicates": 10000,
+  "seed": 20261209,
+  "below_half": 268,
+  "identical": 216,
+  "qualification": "Conditional image bootstrap for the fixed selected checkpoint, not selection-adjusted or hidden-test uncertainty."
+}

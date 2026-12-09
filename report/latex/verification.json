@@ -1,0 +1,17 @@
+{
+  "pages": 5,
+  "main_pages": 4,
+  "references": 8,
+  "figures": 6,
+  "tables": 3,
+  "c1_numerical_assumption_removed": true,
+  "page4_preserved_except_cross_machine_clarification_and_table3_caption": true,
+  "test_reproducibility_only_on_page4": true,
+  "contributions_preserved_except_senhao_report_addition": true,
+  "ablation_values_unchanged": true,
+  "cvpr_sty_unchanged": true,
+  "original_report_unchanged": true,
+  "original_submission_zip_unchanged": true,
+  "method_definitions_and_component_counts_clarified": true,
+  "report1_sha256": "e58b8a721087323af9c8415f64554541ce132dbfa105921de8d5be3244b28fb4"
+}

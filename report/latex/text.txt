@@ -1,0 +1,449 @@
+PAGE 1
+Learning What to Say About an Image
+from One Caption per Training Example
+Senhao MA
+Student ID 50034001
+Bokang GAO
+Student ID 50035017
+Buwei SHENG
+Student ID 50034130
+Abstract
+An image can support several accurate descriptions, while
+the AIAA 2205 benchmark supplies one reference per im-
+age. We train word-level caption generators on 12,000
+image–sentence pairs and rank their proposals using evi-
+dence about visible subjects, actions, and attributes. The
+ﬁnal system combines regional DINOv2 features and a sep-
+arately adapted DINOv3 encoder in a 182.35 MB check-
+point, within the 200 MB limit. It achieves a mean sentence-
+embedding cosine similarity of 0.7436 on all 2,500 valida-
+tion images. With two caption generators held ﬁxed, adding
+sampled descriptions and a visual veriﬁer improves valida-
+tion similarity from 0.7019 to 0.7173.
+1. What the reference describes
+The 10,713 distinct training captions average 10.42 words,
+each reﬂecting one writer’s choice of details. We study both
+generating plausible sentences and selecting one that agrees
+with the reference.
+Our encoder–decoder formulation follows Show and
+Tell [5]. Spatial attention [6] and region-based caption-
+ing [7] motivate local evidence; we use ﬁxed overlapping
+crops, not detector proposals. CIDEr [8] provides a prece-
+dent for caption consensus, although our consensus uses
+model samples and evaluation uses MiniLM cosine. Cap-
+tion heads and scorers are trained only on course pairs.
+2. From image patches to words
+Four independent caption heads propose alternatives, and
+visual and linguistic evidence select the ﬁnal caption (Fig-
+ure 1). Heads 1 and 3 share an adapted DINOv2-B [1] at
+336 and 448 pixels. Head 2 uses frozen DINOv2-B for the
+full image and four crops; head 4 uses adapted DINOv3-
+B [2] at 384 pixels. The full-frame view retains a global
+token and a pooled 6 × 6 patch grid.
+Each head uses two Transformer decoder layers [3] to at-
+tend to the word preﬁx and 256-dimensional visual tokens.
+Its 1,417-token vocabulary contains training words occur-
+ring at least twice and four special tokens. To encourage
+word content, we add 2[1 − cos(g(x), b(c))] to next-token
+cross entropy. g(x) predicts word content from global and
+mean spatial features; b(c) is a normalized word-presence
+vector weighted by training inverse document frequency.
+Beam search, sampling, and training-caption retrieval
+seed the candidate pool. We retain these originals and add
+variants by recombining subjects and predicates or replac-
+ing a word. Scoring sentences lets visual evidence resolve
+alternatives that next-token likelihood may not distinguish.
+3. Experimental setup
+We ﬁt parameters on 12,000 training pairs and select conﬁg-
+urations on 2,500 validation images. Test predictions cover
+2,625 images with instructor-held references. We match
+IDs, reject duplicates, and verify complete coverage before
+scoring. All images receive the same inference rule.
+The supplied frozen all-MiniLM-L6-v2 evaluator tok-
+enizes to at most 64 tokens. Attention-mask mean pool-
+ing and normalization give a 384-dimensional embedding
+e. For prediction pi and reference ri, the score is
+Sval = 1 2500
+2500∑
+i=1
+e(pi)⊤e(ri).
+The evaluator compares validation outputs; it supplies no
+pretrained text representations to the generator or scorers.
+Training and spatial evidence. We lowercase captions,
+preserving internal apostrophes and hyphens. Initial base-
+line heads freeze the encoder and use teacher forcing,
+smoothing 0.05, dropout 0.2, AdamW decay 0.015, two
+warm-up epochs, decoder learning rate 0.0013 with cosine
+decay, batches of 256, and gradient clipping at norm 2.
+Comparisons ﬁx decoder size and reuse cached features.
+Training ﬂips exclude captions with directional words.
+Four overlapping corner crops preserve evidence (Fig-
+ure 2). Each spans two-thirds of each dimension and yields
+a 3 × 3 tile after resizing to 224 pixels. Per-cell 64-bin RGB
+histograms supply color; full-frame features retain context.
+
+PAGE 2
+(a)  
+Visual encoders and caption heads(b)  Candidate construction (d)  Inside one caption head
+(c)  Candidate selection Input image
+Four overlapping
+crops
+DINOv2-B
+Fine-tuned
+Shared across sizes
+DINOv2-B
+Frozen · regional
+Full frame + 4 crops
+DINOv3-B
+Fine-tuned
+Three depths
+V
+isual tokensCaption heads (d) Head 1
+336 px Head 3
+448 px Head 2
+336 px Head 4
+384 px Full frame: 1 global + 6 × 6 spatial tokens
+Selected visual features Beam sear
+ch + samplingW
+idth 8 · 192 samplesInitial candidates
+T
+rainingcaptions
+Caption r
+etrievalLexical
+top 8 Image–text
+top 8 Pr
+edicted wordsAdapted DINOv2-B · 336 px
+Edit candidates
+S
+1 P1S 2 P2S 1 P2Recombine spans · Replace words
+S: subject   P: pr
+edicateKeep originals
+Expanded candidate pool
+Independent weights per head
+V
+isualtokens
+256-D pr ojection+ visual positions a
+blue … T
+oken prefixT
+oken embeddings+ token positions
+Masked self-attn. V isualcr oss-attn.FFN 
+V
+isual keys and valuesT
+ransformer decoder × 2
+ptNext-token
+distribution
+Append the selected token and r
+epeatIncludes the 448 px r
+egional viewActive scoring weights
+Likelihood
+0.45 W
+ord match0.5 Consensus
+1 V
+isual verifier1 Sentence fit
+1 Concept
+3 Role
+0.5 Denoising
+0.35 W
+eighted score
+S(c) = ∑
+k
+wk sk(c)Select maximum
+Selected caption
+“a blue and yellow train is parked in fr
+ont of a blue building.”
+Figure 1. Four-head image captioning. (a) Visual encoders and caption heads. (b) Candidate construction. (c) Selection on a validation
+image. (d) Autoregressive decoding inside one head. Dashed purple arrows carry visual features to retrieval and scoring.
+Square input (336 px)
+A
+A: upper left
+B
+B: upper right
+C
+C: lower leftD
+ D: lower right
+Crop
+Figure 2. Actual regional inputs. Validation image 01456 af-
+ter square resizing, with four crop boxes and their corresponding
+views. Each crop → 224 px → 3 × 3 pooled tokens; full-frame
+features are retained.
+We compare frozen features, low-rank updates in the ﬁ-
+nal three visual blocks, and joint backbone–decoder train-
+ing. Joint training uses resized crops, ﬂips, mild photo-
+metric augmentation, and smaller learning rates in earlier
+blocks. An auxiliary image embedding predicts a course-
+trained caption representation, excluding the evaluation en-
+coder.
+Combining complementary heads. We tune DINOv2-B
+at 336 pixels and DINOv3-B at 384 pixels for 20 epochs,
+retaining epochs 14 and 20. Another head, from epoch 12
+of a 24-epoch 448-pixel continuation, shares the adapted
+DINOv2. Frozen regional DINOv2 views at 336 and 448
+pixels supply caption and attribute evidence without dupli-
+cating the backbone.
+Choosing a complete sentence. Beam search averages
+the four heads’ next-token log probabilities and applies a
+length penalty. We retain eight beams and sample 192 de-
+scriptions from individual heads and this log-probability en-
+semble. Word content and image–text similarity each re-
+trieve eight training sentences; subject–predicate recombi-
+nation and masked-word editing expand the pool.
+Three visual veriﬁers distinguish paired captions from
+hard negatives. Two sentence-ﬁt graders regress three
+training-only targets on out-of-fold proposals: course-
+trained semantic cosine, IDF-weighted word cosine, and
+normalized concept overlap; their outputs are averaged.
+Three concept predictors score IDF-weighted cosine be-
+tween image tag probabilities and caption tags. Two role
+predictors take a weighted mean of prior-adjusted log prob-
+abilities of parsed caption ﬁelds. One denoiser learns
+masked-word recovery and replacement detection; its ﬁnal
+score averages token-validity log probabilities with clipped
+square-root IDF weights. Within each family, scores are av-
+eraged across views.
+The ﬁnal weights are likelihood 0.45, word match 0.5,
+sample consensus 1, visual veriﬁer 1, sentence ﬁt 1, con-
+cept agreement 3, role agreement 0.5, and denoising 0.35.
+Whole-validation mean selected these weights; they are not
+independently optimal.
+Storage and execution. We store DINOv2 base matrices
+at six bits and adapted differences at two bits per weight
+in blocks of 64, DINOv3 matrices at four bits, and main de-
+coder/veriﬁer matrices at eight. Scales restore ﬂoating-point
+weights for computation. Visual weights, vocabulary, and
+the training-caption bank support ofﬂine inference. Scores
+use the serialized checkpoint; a matching pre-quantization
+checkpoint is unavailable to isolate compression loss.
+
+PAGE 3
+4. Validation results
+We ﬁrst compare complete systems, then isolate decoding
+and resolution choices. Table 1 reports historical develop-
+ment results on all 2,500 validation images; the oversize
+ensemble is not a valid submission under the size limit.
+Table 1. Main results and ﬁxed-head comparison. Gains are
+relative to each block’s baseline, using unrounded means where
+available.
+Conﬁguration Cosine Gain
+System comparison
+Shared encoder, three resolutions 0.6988 –
+Oversize ensemble (> 200 MB) 0.7448 –
+Final checkpoint (182.35 MB) 0.7436 +0.0447
+Same two caption heads
+Beam search 0.7019 –
+Sampling and visual veriﬁcation 0.7173 +0.0154
+Table 2. Encoder resolution and reranking. Input sizes are in
+pixels. First four rows: epoch 32, beam ﬁve, lexical weight two.
+Shared model: epochs 24/32/24, lexical weight one. Parentheses
+show reranking gains from displayed means.
+Encoder / input Beam Reranked (gain)
+DINOv2-S, 336 0.6686 0.6766 (+0.0080)
+DINOv2-B, 224 0.6687 0.6808 (+0.0121)
+DINOv2-B, 336 0.6832 0.6900 (+0.0068)
+DINOv2-B, 448 0.6782 0.6854 (+0.0072)
+Shared B, 3 sizes 0.6958 0.6988 (+0.0030)
+Table 2 tests a simple scaling assumption. Increasing base-
+encoder resolution from 224 to 336 pixels improves both
+decoding rules, but 448 pixels gives back part of the gain.
+These runs all pool to a 6 × 6 grid and use different de-
+coder initializations, so resolution is not the only source of
+variation.
+At 336 pixels, lexical retrieval alone scores 0.6006, beam
+search reaches 0.6832, and combining generated and re-
+trieved candidates reaches 0.6900. Retrieval can match a
+subject while missing its attributes or background. A Con-
+vNeXt V2 [4] base encoder with multilevel spatial grids
+reaches 0.6767 under lexical reranking.
+With the same two caption heads, the larger candidate
+set and veriﬁcation improve the mean by 0.0154. Relative
+to the three-resolution system, the ﬁnal checkpoint gains
+0.0447. The oversize ensemble’s advantage is not a con-
+trolled estimate of quantization loss because the systems
+differ beyond weight precision.
+Independent inference gives 0.7436184 versus the orig-
+inal 0.74355245. A 95% percentile interval from 10,000
+0.0
+0.2 0.4 0.6 0.8 1.0 Cosine threshold
+0
+25
+50
+75
+100
+Images at or above (%)Median 0.762
+Three resolutions
+Final checkpoint
+Figure 3. Validation score distributions. Fraction of the same
+2,500 images at or above each threshold; guides mark the ﬁnal
+median. Historical development run.
+image bootstrap resamples is [0.7361, 0.7508]. This condi-
+tional interval does not correct for model selection or esti-
+mate hidden-test uncertainty.
+< 0.50453
+[0.50, 0.75)918
+≥ 0.751,129
+< 0.50269
+[0.50, 0.75)922
+≥ 0.751,309
+Thr
+ee resolutionsFinal checkpoint Higher band  498
+Same band  1,826 Lower band  176 
+Figure 4. Movement across score bands. Each image contributes
+one transition at the 0.50 and 0.75 cutoffs. Ribbon widths show
+counts in the historical paired comparison.
+Variation and run provenance. In Figure 4, 226 of 453
+images initially below 0.50 reach that threshold, while 42
+newly fall below it. The 10th percentile is 0.488, the median
+0.762, and the 90th percentile 0.989. The historical run has
+215 identical lowercased strings and 269 scores below 0.5
+(10.8%). Independent inference instead has 216 and 268
+(10.7%). We retain the historical paired ﬁgures rather than
+mixing runs; both means round to 0.7436.
+The course uses R = (P − Q)/(1 − Q), with hidden-
+test mean P and instructor baseline 0 < Q < 1. Its 15-point
+band requires P > (1+Q)/2. A conﬁrmed baseline and our
+hidden-test score are unavailable to us, so validation results
+do not establish a numerical test threshold or performance
+grade.
+
+PAGE 4
+Rank
+Cosine
+Output
+Reference
+(a) Action and object
+10th percentile
+0.488
+a man in a white t - shirt is standing in
+a field.
+a man in a white t - shirt is walking up
+a hill with a pine cone in his hand.
+(b) Different emphasis
+50th percentile
+0.762
+a person on a bike is jumping through
+the woods.
+a person on a bike is jumping through
+the air.
+(c) Extra attribute
+90th percentile
+0.989
+a blue and yellow train is parked in
+front of a blue building.
+a blue and yellow train is parked in
+front of a building.
+Figure 5. Validation examples at three percentiles. Verbatim captions and scores are from independent inference; percentiles are rounded
+ranks among 2,500 scores. Colored phrases highlight differences in action, emphasis, and attributes.
+5. What the model gets right and wrong
+Figure 5 distinguishes errors from emphasis. In (a), stand-
+ing replaces walking uphill and the pine cone is omitted. In
+(b), both descriptions ﬁt the jumping cyclist: the reference
+emphasizes being airborne, the model the woods. In (c),
+the model adds the building’s color. Reference agreement
+therefore differs from visual correctness.
+0
+.05 .10 
+Δ mean cosineRefer
+ence groupn Final Pair ed gainSubject terms
+Refer
+ence lengthHuman
+1,203 0.712 Animal
+618 0.777 V
+ehicle369 0.789 ≤7 words
+335 0.757 8–1
+1 words1,469 0.759 12–15 words
+550 0.715 ≥16 words
+146 0.671 
+Figure 6. Scores and gains by reference group. Historical com-
+parison with 95% intervals from 5,000 paired within-group resam-
+ples, conditional on ﬁtted models. Subject groups overlap.
+Figure 6 groups images by reference terms. Vehicle
+and animal descriptions score higher than human refer-
+ences, where several people can provide plausible subjects.
+Outputs average 10.49 words. Longer references score
+lower, but length and scene complexity co-vary, preventing
+a causal interpretation.
+Testing the ﬁnal score. We zero one ﬁnal-ranking weight
+while keeping the candidate pool and trained components
+ﬁxed. All 2,500 full-score captions match independent in-
+ference, isolating ﬁnal selection rather than training or can-
+didate generation.
+Table 3. Fixed-pool reranking ablation. Independent-run mean
+and change from full score; no retraining.
+Removed term Cosine ∆
+None (full score) 0.7436 –
+Likelihood 0.7390 -0.0047
+Word match 0.7441 +0.0005
+Sample consensus 0.7419 -0.0018
+Visual veriﬁer 0.7411 -0.0026
+Sentence ﬁt 0.7425 -0.0011
+Concept agreement 0.7398 -0.0038
+Role agreement 0.7430 -0.0006
+Denoising 0.7439 +0.0002
+Likelihood and concept removal cause the largest drops.
+Removing word match or denoising slightly raises the
+mean, but both paired 95% intervals include zero; the se-
+lected weights are not uniformly beneﬁcial.
+Selection and reproducibility. Repeated validation-
+based selection can make these results optimistic. Cross-
+machine Test inference matches 2,576/2,625 captions;
+image-batch probes explain only part of the differences. We
+retain the original Test CSV and checkpoint, and treat vali-
+dation scores as development estimates.
+6. Conclusion
+Our system reaches 0.7436 validation cosine within 200
+MB. Comparisons support selecting complete sentences
+and reveal unequal scoring contributions. Action and re-
+lation errors remain; controlled compression and training
+ablations would strengthen causal attribution.
+
+PAGE 5
+Contribution Statement
+Senhao MA. Initiated the project: surveyed the course
+requirements and the captioning literature, built the base
+model architecture and training algorithm, set up the pre-
+trained image backbones, prepared the training data, and
+ran the ﬁrst full training runs. He then iterated on the ar-
+chitecture and optimisation recipe against validation per-
+formance, raising mean validation similarity from 0.54 to
+0.695. In the ﬁnal stage he carried out the code-execution
+and reproducibility checks of the submitted system. During
+report preparation, he also created ﬁgures and reﬁned the
+manuscript.
+Bokang GAO. Took over the project at a validation similar-
+ity of 0.695 and provided the server compute that relieved
+the limited local hardware, which allowed the later exper-
+iments to run at scale. He continued to revise the model
+algorithm and architecture in successive iterations, raising
+the mean validation similarity to the reported 0.7436. In the
+writing stage he produced the ﬁrst version of the report to
+the required structure and revised the ﬁgures it contains.
+Buwei SHENG. Contributed most of the ideas for improv-
+ing the model during the training stage, which guided the
+architecture and decoding changes that were tested in the
+experiments. For the report he checked the content and ﬁg-
+ures of the ﬁrst draft, designed the overall pipeline ﬁgure,
+reorganised the structure of the paper, and polished the lan-
+guage across several revision rounds, producing the ﬁnal
+version of the report.
+References
+[1] Maxime Oquab, Timothée Darcet, Théo Moutakanni, et al.
+DINOv2: Learning robust visual features without supervision.
+TMLR, 2024.
+[2] Oriane Siméoni, Huy V. Vo, Maximilian Seitzer, et al. DI-
+NOv3. arXiv:2508.10104, 2025.
+[3] Ashish Vaswani, Noam Shazeer, Niki Parmar, et al. Attention
+is all you need. In NeurIPS, 2017.
+[4] Sanghyun Woo, Shoubhik Debnath, Ronghang Hu, et al. Con-
+vNeXt V2: Co-designing and scaling ConvNets with masked
+autoencoders. In CVPR, 2023.
+[5] Oriol Vinyals, Alexander Toshev, Samy Bengio, and Dumitru
+Erhan. Show and tell: A neural image caption generator. In
+CVPR, 2015.
+[6] Kelvin Xu, Jimmy Ba, Ryan Kiros, et al. Show, attend and
+tell: Neural image caption generation with visual attention. In
+ICML, pages 2048–2057, 2015.
+[7] Peter Anderson, Xiaodong He, Chris Buehler, et al. Bottom-
+up and top-down attention for image captioning and visual
+question answering. In CVPR, 2018.
+[8] Ramakrishna Vedantam, C. Lawrence Zitnick, and Devi
+Parikh. CIDEr: Consensus-based image description evalua-
+tion. In CVPR, 2015.

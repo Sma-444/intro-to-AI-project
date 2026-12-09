@@ -1,33 +1,32 @@
-# AIAA2205 图像描述生成项目交接
+﻿# AIAA2205 图像描述生成项目 —— 交付与复现归档
 
-当前最佳：DINOv2-small + 4层Transformer，336输入，seed2206；完整Validation相似度 **0.690574467**，最佳epoch12，模型111.73 MB。尚未达到0.7。训练代码、历史实验记录和论文研究资料在captioning/。
+本仓库保存 AIAA2205 课程项目（图像描述生成）的全部可公开材料。**大文件通过 Release 资产分发**，仓库本身只保存文本与源码。
 
-## 接手步骤
+## 目录
 
-1. 下载本仓库代码（git clone或Code → Download ZIP）。
-2. 使用Python 3.11+运行 `python download_assets.py`，下载并校验继续训练所需的全部图片、MiniLM评分模型、DINO预训练权重和最佳实验的权重/恢复状态。Python3.14为原训练环境。
-3. 如需所有历史模型、课件和旧提交产物，运行 `python download_assets.py --all`。
-4. 环境安装、评分定义、完整实验表及续训命令见 [交接说明](handoff/完整本地交接说明.md)。该文档描述原本地包布局；**本仓库根目录就是文档中的01_可运行项目**，课程和旧提交资料在下载后handoff/下。
-5. 原课程要求已另存 [COURSE_README.md](COURSE_README.md)。原机器依赖版本见handoff/原机器环境.json。
+| 目录 | 内容 |
+| --- | --- |
+| `captioning/` | 原始训练代码、实验记录与研究资料（交接包，见根目录 README.md） |
+| `handoff/` | 交接说明、原机器环境、迁移检查结果 |
+| `report/` | **最终报告**：`final-report.pdf`（提交终稿）、`latex/`（LaTeX 源码、图表、消融证据）、`reviews/`（评审与修改记录）、`history/`（历史版本与源码包） |
+| `submission/` | **课程提交物**：`test_predictions.csv`、`code/`（46 个模块 + README + 依赖）、`model/`（模型说明与许可证） |
+| `reproduction/` | **独立复现证据**：`evidence/`（逐图余弦打分、复现预测、差异清单、环境记录）、`deliverables/`、`logs/` |
+| `scripts/` | `audit/`（提交校验脚本）、`build/`（报告构建脚本） |
 
-## 环境和验证
+## 大文件
 
-先安装适合GPU驱动的torch/torchvision（原版本2.11.0+cu128/0.26.0+cu128），再 `pip install -r requirements-portable.txt`。原版本不可用时选兼容组合并记录差异，先验证再训练。
+见 `release-assets.json` 与 Release 页。核心资产：
 
-```bash
-python captioning/evaluate_saved.py --checkpoint captioning/runs/dinov2_transformer_336_decoder4_seed2206/best_model.pt
-```
+- `final_model.pt` —— 最终 4 头模型（182 MB），推理所需全部权重、词表、caption bank 与解码设置；
+- `Group1-as-submitted.zip` —— 实际提交的课程压缩包（168 MB）；
+- `handoff-2026-11-25` 下的 21 个资产 —— 课程图片、MiniLM 评分模型、DINO 预训练权重、历史实验 checkpoint。
 
-## 从最佳权重继续训练新阶段
+## 结果口径
 
-```bash
-python captioning/train_transformer_continue.py --backbone dinov2_small --image-size 336 --decoder-layers 4 --seed 2206 --init-checkpoint captioning/runs/dinov2_transformer_336_decoder4_seed2206/best_model.pt --encoder-lr 2e-6 --decoder-lr 3e-5 --freeze-epochs 0 --epochs 8 --patience 3 --batch-size 24 --output-dir captioning/runs/finetune_stage2_v1
-```
-
-这是交接新增的微调起点，已通过小批量更新/保存加载检查，但没有跑完该8轮配方，不能声称已有提升。原16轮实验已完成，直接resume不会增加训练预算。
-
-大文件在[Release](https://github.com/Sma-444/intro-to-AI-project/releases/tag/handoff-2026-11-25)，支持单独下载；默认不下载历史模型及课件。文件清单与SHA256见assets-manifest.json。不上传Windows虚拟环境、下载缓存、重复的完整7.62 GB ZIP。
+- 原验证均值 0.74355245，独立复现 0.7436184，报告均写作 0.7436（2,500 张）。
+- 验证集 bootstrap 95% 区间 [0.7361, 0.7508]，仅反映图像重采样波动，不消除选模偏差。
+- 独立 Test 推理与原提交 CSV 有 2,576/2,625 条一致、49 条不同，成因是服务器与笔记本的跨设备数值差异。
 
 ## 课程边界
 
-Training用于拟合，Validation只用于选择/评分，Test只做最终推理。禁止外部图文训练数据、预训练文本decoder/完整VLM、以MiniLM输出训练模型。完整提交checkpoint小于200 MB。验证分数不是正确率或正式课程分数。旧提交文件不是当前最佳模型的预测，不能直接提交。正式四页报告尚未完成。
+Training 用于拟合，Validation 只用于选择与评分，Test 只做最终推理；未使用外部图文训练数据、预训练文本解码器或完整 VLM；提交 checkpoint 严格小于 200 MB。验证相似度不是正确率，也不是课程正式分数。

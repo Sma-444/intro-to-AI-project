@@ -1,0 +1,1055 @@
+Encoding view dino 336 region
+  view pass size=336 levels=region flip=False
+    encoded 160/2625 in 5.0s
+    encoded 320/2625 in 9.1s
+    encoded 480/2625 in 13.1s
+    encoded 640/2625 in 17.2s
+    encoded 800/2625 in 21.3s
+    encoded 960/2625 in 25.5s
+    encoded 1120/2625 in 29.8s
+    encoded 1280/2625 in 34.0s
+    encoded 1440/2625 in 38.1s
+    encoded 1600/2625 in 42.4s
+    encoded 1760/2625 in 46.6s
+    encoded 1920/2625 in 50.8s
+    encoded 2080/2625 in 55.0s
+    encoded 2240/2625 in 59.2s
+    encoded 2400/2625 in 63.4s
+    encoded 2560/2625 in 69.3s
+    encoded 2625/2625 in 71.7s
+  encoded 2625 images in 71.9s
+  view pass size=336 levels=region flip=True
+    encoded 160/2625 in 3.4s
+    encoded 320/2625 in 6.9s
+    encoded 480/2625 in 10.3s
+    encoded 640/2625 in 13.7s
+    encoded 800/2625 in 17.5s
+    encoded 960/2625 in 20.9s
+    encoded 1120/2625 in 24.6s
+    encoded 1280/2625 in 28.5s
+    encoded 1440/2625 in 32.0s
+    encoded 1600/2625 in 35.8s
+    encoded 1760/2625 in 42.0s
+    encoded 1920/2625 in 48.8s
+    encoded 2080/2625 in 56.4s
+    encoded 2240/2625 in 64.0s
+    encoded 2400/2625 in 71.6s
+    encoded 2560/2625 in 79.1s
+    encoded 2625/2625 in 82.2s
+  encoded 2625 images in 82.4s
+  view pass size=392 levels=region flip=False
+    encoded 160/2625 in 8.6s
+    encoded 320/2625 in 13.7s
+    encoded 480/2625 in 17.7s
+    encoded 640/2625 in 21.8s
+    encoded 800/2625 in 25.8s
+    encoded 960/2625 in 29.8s
+    encoded 1120/2625 in 33.8s
+    encoded 1280/2625 in 37.8s
+    encoded 1440/2625 in 41.8s
+    encoded 1600/2625 in 45.8s
+    encoded 1760/2625 in 49.8s
+    encoded 1920/2625 in 53.7s
+    encoded 2080/2625 in 57.8s
+    encoded 2240/2625 in 61.7s
+    encoded 2400/2625 in 66.6s
+    encoded 2560/2625 in 71.4s
+    encoded 2625/2625 in 73.4s
+  encoded 2625 images in 73.5s
+  view pass size=280 levels=region flip=True
+    encoded 160/2625 in 3.0s
+    encoded 320/2625 in 5.9s
+    encoded 480/2625 in 8.8s
+    encoded 640/2625 in 11.6s
+    encoded 800/2625 in 14.5s
+    encoded 960/2625 in 111.1s
+    encoded 1120/2625 in 114.1s
+    encoded 1280/2625 in 116.9s
+    encoded 1440/2625 in 119.9s
+    encoded 1600/2625 in 122.8s
+    encoded 1760/2625 in 125.6s
+    encoded 1920/2625 in 128.4s
+    encoded 2080/2625 in 131.2s
+    encoded 2240/2625 in 134.0s
+    encoded 2400/2625 in 136.8s
+    encoded 2560/2625 in 139.5s
+    encoded 2625/2625 in 140.7s
+  encoded 2625 images in 140.9s
+Encoding view dino 448 region
+  view pass size=448 levels=region flip=False
+    encoded 160/2625 in 4.5s
+    encoded 320/2625 in 9.1s
+    encoded 480/2625 in 13.6s
+    encoded 640/2625 in 18.1s
+    encoded 800/2625 in 22.7s
+    encoded 960/2625 in 27.3s
+    encoded 1120/2625 in 31.8s
+    encoded 1280/2625 in 36.3s
+    encoded 1440/2625 in 40.8s
+    encoded 1600/2625 in 45.4s
+    encoded 1760/2625 in 49.9s
+    encoded 1920/2625 in 54.4s
+    encoded 2080/2625 in 59.0s
+    encoded 2240/2625 in 63.5s
+    encoded 2400/2625 in 68.1s
+    encoded 2560/2625 in 72.6s
+    encoded 2625/2625 in 74.5s
+  encoded 2625 images in 74.6s
+  view pass size=448 levels=region flip=True
+    encoded 160/2625 in 4.5s
+    encoded 320/2625 in 9.0s
+    encoded 480/2625 in 13.5s
+    encoded 640/2625 in 18.0s
+    encoded 800/2625 in 22.5s
+    encoded 960/2625 in 27.0s
+    encoded 1120/2625 in 31.5s
+    encoded 1280/2625 in 36.0s
+    encoded 1440/2625 in 40.5s
+    encoded 1600/2625 in 45.1s
+    encoded 1760/2625 in 49.6s
+    encoded 1920/2625 in 54.2s
+    encoded 2080/2625 in 58.8s
+    encoded 2240/2625 in 63.2s
+    encoded 2400/2625 in 67.8s
+    encoded 2560/2625 in 72.4s
+    encoded 2625/2625 in 74.3s
+  encoded 2625 images in 74.5s
+  view pass size=392 levels=region flip=False
+    encoded 160/2625 in 5.3s
+    encoded 320/2625 in 10.6s
+    encoded 480/2625 in 15.5s
+    encoded 640/2625 in 19.6s
+    encoded 800/2625 in 23.6s
+    encoded 960/2625 in 27.6s
+    encoded 1120/2625 in 31.7s
+    encoded 1280/2625 in 36.8s
+    encoded 1440/2625 in 42.5s
+    encoded 1600/2625 in 46.6s
+    encoded 1760/2625 in 50.6s
+    encoded 1920/2625 in 54.6s
+    encoded 2080/2625 in 58.8s
+    encoded 2240/2625 in 62.8s
+    encoded 2400/2625 in 66.8s
+    encoded 2560/2625 in 71.0s
+    encoded 2625/2625 in 72.7s
+  encoded 2625 images in 72.8s
+  view pass size=504 levels=region flip=True
+    encoded 160/2625 in 6.1s
+    encoded 320/2625 in 11.6s
+    encoded 480/2625 in 16.9s
+    encoded 640/2625 in 22.2s
+    encoded 800/2625 in 27.5s
+    encoded 960/2625 in 32.8s
+    encoded 1120/2625 in 38.1s
+    encoded 1280/2625 in 43.4s
+    encoded 1440/2625 in 48.7s
+    encoded 1600/2625 in 56.3s
+    encoded 1760/2625 in 69.0s
+    encoded 1920/2625 in 76.2s
+    encoded 2080/2625 in 83.7s
+    encoded 2240/2625 in 91.1s
+    encoded 2400/2625 in 100.0s
+    encoded 2560/2625 in 108.3s
+    encoded 2625/2625 in 110.6s
+  encoded 2625 images in 111.6s
+Encoding view tuned 336 multi
+  view pass size=336 levels=multi flip=False
+    encoded 160/2625 in 2.1s
+    encoded 320/2625 in 4.1s
+    encoded 480/2625 in 5.9s
+    encoded 640/2625 in 7.9s
+    encoded 800/2625 in 9.8s
+    encoded 960/2625 in 11.7s
+    encoded 1120/2625 in 13.9s
+    encoded 1280/2625 in 15.6s
+    encoded 1440/2625 in 17.6s
+    encoded 1600/2625 in 19.6s
+    encoded 1760/2625 in 21.5s
+    encoded 1920/2625 in 23.9s
+    encoded 2080/2625 in 25.8s
+    encoded 2240/2625 in 27.8s
+    encoded 2400/2625 in 29.6s
+    encoded 2560/2625 in 31.6s
+    encoded 2625/2625 in 32.5s
+  encoded 2625 images in 33.4s
+  view pass size=336 levels=multi flip=True
+    encoded 160/2625 in 2.3s
+    encoded 320/2625 in 4.3s
+    encoded 480/2625 in 6.1s
+    encoded 640/2625 in 7.8s
+    encoded 800/2625 in 9.5s
+    encoded 960/2625 in 11.3s
+    encoded 1120/2625 in 13.1s
+    encoded 1280/2625 in 15.0s
+    encoded 1440/2625 in 16.9s
+    encoded 1600/2625 in 18.9s
+    encoded 1760/2625 in 20.8s
+    encoded 1920/2625 in 22.8s
+    encoded 2080/2625 in 24.7s
+    encoded 2240/2625 in 26.7s
+    encoded 2400/2625 in 28.7s
+    encoded 2560/2625 in 32.8s
+    encoded 2625/2625 in 33.6s
+  encoded 2625 images in 34.2s
+  view pass size=392 levels=multi flip=False
+    encoded 160/2625 in 2.6s
+    encoded 320/2625 in 6.3s
+    encoded 480/2625 in 8.9s
+    encoded 640/2625 in 12.6s
+    encoded 800/2625 in 15.1s
+    encoded 960/2625 in 17.6s
+    encoded 1120/2625 in 20.1s
+    encoded 1280/2625 in 22.5s
+    encoded 1440/2625 in 25.3s
+    encoded 1600/2625 in 27.7s
+    encoded 1760/2625 in 30.2s
+    encoded 1920/2625 in 32.9s
+    encoded 2080/2625 in 35.6s
+    encoded 2240/2625 in 38.5s
+    encoded 2400/2625 in 41.3s
+    encoded 2560/2625 in 43.8s
+    encoded 2625/2625 in 45.0s
+  encoded 2625 images in 45.1s
+  view pass size=280 levels=multi flip=True
+    encoded 160/2625 in 1.2s
+    encoded 320/2625 in 2.7s
+    encoded 480/2625 in 4.4s
+    encoded 640/2625 in 5.6s
+    encoded 800/2625 in 6.8s
+    encoded 960/2625 in 8.1s
+    encoded 1120/2625 in 9.6s
+    encoded 1280/2625 in 11.1s
+    encoded 1440/2625 in 12.4s
+    encoded 1600/2625 in 13.8s
+    encoded 1760/2625 in 15.0s
+    encoded 1920/2625 in 16.4s
+    encoded 2080/2625 in 17.7s
+    encoded 2240/2625 in 19.1s
+    encoded 2400/2625 in 20.5s
+    encoded 2560/2625 in 21.8s
+    encoded 2625/2625 in 22.3s
+  encoded 2625 images in 22.4s
+Encoding view tuned 448 multi
+  view pass size=448 levels=multi flip=False
+    encoded 160/2625 in 2.7s
+    encoded 320/2625 in 5.6s
+    encoded 480/2625 in 8.6s
+    encoded 640/2625 in 12.6s
+    encoded 800/2625 in 16.3s
+    encoded 960/2625 in 19.3s
+    encoded 1120/2625 in 22.5s
+    encoded 1280/2625 in 26.1s
+    encoded 1440/2625 in 29.5s
+    encoded 1600/2625 in 32.5s
+    encoded 1760/2625 in 35.4s
+    encoded 1920/2625 in 38.4s
+    encoded 2080/2625 in 41.4s
+    encoded 2240/2625 in 44.3s
+    encoded 2400/2625 in 47.3s
+    encoded 2560/2625 in 50.3s
+    encoded 2625/2625 in 51.7s
+  encoded 2625 images in 51.8s
+  view pass size=448 levels=multi flip=True
+    encoded 160/2625 in 2.7s
+    encoded 320/2625 in 5.9s
+    encoded 480/2625 in 8.9s
+    encoded 640/2625 in 11.9s
+    encoded 800/2625 in 14.8s
+    encoded 960/2625 in 17.6s
+    encoded 1120/2625 in 20.6s
+    encoded 1280/2625 in 23.5s
+    encoded 1440/2625 in 26.4s
+    encoded 1600/2625 in 30.7s
+    encoded 1760/2625 in 34.0s
+    encoded 1920/2625 in 37.0s
+    encoded 2080/2625 in 40.1s
+    encoded 2240/2625 in 43.7s
+    encoded 2400/2625 in 47.0s
+    encoded 2560/2625 in 49.9s
+    encoded 2625/2625 in 51.3s
+  encoded 2625 images in 51.3s
+  view pass size=392 levels=multi flip=False
+    encoded 160/2625 in 2.1s
+    encoded 320/2625 in 4.8s
+    encoded 480/2625 in 7.2s
+    encoded 640/2625 in 9.6s
+    encoded 800/2625 in 12.5s
+    encoded 960/2625 in 15.0s
+    encoded 1120/2625 in 17.5s
+    encoded 1280/2625 in 19.9s
+    encoded 1440/2625 in 22.3s
+    encoded 1600/2625 in 24.6s
+    encoded 1760/2625 in 27.1s
+    encoded 1920/2625 in 29.5s
+    encoded 2080/2625 in 31.9s
+    encoded 2240/2625 in 34.2s
+    encoded 2400/2625 in 36.7s
+    encoded 2560/2625 in 39.1s
+    encoded 2625/2625 in 40.2s
+  encoded 2625 images in 40.3s
+  view pass size=504 levels=multi flip=True
+    encoded 160/2625 in 3.5s
+    encoded 320/2625 in 7.2s
+    encoded 480/2625 in 11.0s
+    encoded 640/2625 in 15.3s
+    encoded 800/2625 in 20.5s
+    encoded 960/2625 in 24.7s
+    encoded 1120/2625 in 28.4s
+    encoded 1280/2625 in 32.3s
+    encoded 1440/2625 in 36.1s
+    encoded 1600/2625 in 39.8s
+    encoded 1760/2625 in 43.5s
+    encoded 1920/2625 in 48.1s
+    encoded 2080/2625 in 51.9s
+    encoded 2240/2625 in 55.9s
+    encoded 2400/2625 in 59.7s
+    encoded 2560/2625 in 63.5s
+    encoded 2625/2625 in 65.3s
+  encoded 2625 images in 65.4s
+Encoding view v3 384 multi
+  view pass size=384 levels=multi flip=False
+    encoded 160/2625 in 2.2s
+    encoded 320/2625 in 4.5s
+    encoded 480/2625 in 7.2s
+    encoded 640/2625 in 9.5s
+    encoded 800/2625 in 11.9s
+    encoded 960/2625 in 14.0s
+    encoded 1120/2625 in 16.4s
+    encoded 1280/2625 in 18.6s
+    encoded 1440/2625 in 20.9s
+    encoded 1600/2625 in 23.1s
+    encoded 1760/2625 in 25.3s
+    encoded 1920/2625 in 28.0s
+    encoded 2080/2625 in 30.5s
+    encoded 2240/2625 in 32.7s
+    encoded 2400/2625 in 34.8s
+    encoded 2560/2625 in 37.4s
+    encoded 2625/2625 in 38.5s
+  encoded 2625 images in 39.0s
+  view pass size=384 levels=multi flip=True
+    encoded 160/2625 in 3.0s
+    encoded 320/2625 in 5.8s
+    encoded 480/2625 in 8.1s
+    encoded 640/2625 in 10.2s
+    encoded 800/2625 in 12.4s
+    encoded 960/2625 in 14.6s
+    encoded 1120/2625 in 16.9s
+    encoded 1280/2625 in 19.0s
+    encoded 1440/2625 in 21.2s
+    encoded 1600/2625 in 23.5s
+    encoded 1760/2625 in 25.6s
+    encoded 1920/2625 in 28.1s
+    encoded 2080/2625 in 30.4s
+    encoded 2240/2625 in 32.4s
+    encoded 2400/2625 in 34.4s
+    encoded 2560/2625 in 36.8s
+    encoded 2625/2625 in 37.8s
+  encoded 2625 images in 37.9s
+  view pass size=320 levels=multi flip=False
+    encoded 160/2625 in 1.4s
+    encoded 320/2625 in 3.2s
+    encoded 480/2625 in 4.7s
+    encoded 640/2625 in 6.2s
+    encoded 800/2625 in 7.7s
+    encoded 960/2625 in 9.5s
+    encoded 1120/2625 in 10.9s
+    encoded 1280/2625 in 12.6s
+    encoded 1440/2625 in 14.1s
+    encoded 1600/2625 in 15.5s
+    encoded 1760/2625 in 17.0s
+    encoded 1920/2625 in 18.7s
+    encoded 2080/2625 in 20.2s
+    encoded 2240/2625 in 21.7s
+    encoded 2400/2625 in 23.3s
+    encoded 2560/2625 in 24.7s
+    encoded 2625/2625 in 25.5s
+  encoded 2625 images in 25.5s
+  view pass size=448 levels=multi flip=True
+    encoded 160/2625 in 2.6s
+    encoded 320/2625 in 5.4s
+    encoded 480/2625 in 8.8s
+    encoded 640/2625 in 12.7s
+    encoded 800/2625 in 15.4s
+    encoded 960/2625 in 18.8s
+    encoded 1120/2625 in 22.2s
+    encoded 1280/2625 in 25.8s
+    encoded 1440/2625 in 28.7s
+    encoded 1600/2625 in 32.3s
+    encoded 1760/2625 in 35.3s
+    encoded 1920/2625 in 38.2s
+    encoded 2080/2625 in 41.1s
+    encoded 2240/2625 in 44.5s
+    encoded 2400/2625 in 47.4s
+    encoded 2560/2625 in 50.5s
+    encoded 2625/2625 in 51.8s
+  encoded 2625 images in 51.8s
+Test decoded 4 / 2625; batch 4.8s; peak 1.68 GB
+Test decoded 8 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 12 / 2625; batch 3.6s; peak 1.68 GB
+Test decoded 16 / 2625; batch 3.0s; peak 1.68 GB
+Test decoded 20 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 24 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 28 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 32 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 36 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 40 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 44 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 48 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 52 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 56 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 60 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 64 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 68 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 72 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 76 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 80 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 84 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 88 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 92 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 96 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 100 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 104 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 108 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 112 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 116 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 120 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 124 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 128 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 132 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 136 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 140 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 144 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 148 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 152 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 156 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 160 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 164 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 168 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 172 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 176 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 180 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 184 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 188 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 192 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 196 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 200 / 2625; batch 3.8s; peak 1.68 GB
+Test decoded 204 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 208 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 212 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 216 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 220 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 224 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 228 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 232 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 236 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 240 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 244 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 248 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 252 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 256 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 260 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 264 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 268 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 272 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 276 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 280 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 284 / 2625; batch 3.0s; peak 1.68 GB
+Test decoded 288 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 292 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 296 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 300 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 304 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 308 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 312 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 316 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 320 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 324 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 328 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 332 / 2625; batch 3.7s; peak 1.68 GB
+Test decoded 336 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 340 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 344 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 348 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 352 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 356 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 360 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 364 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 368 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 372 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 376 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 380 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 384 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 388 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 392 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 396 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 400 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 404 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 408 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 412 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 416 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 420 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 424 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 428 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 432 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 436 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 440 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 444 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 448 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 452 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 456 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 460 / 2625; batch 3.0s; peak 1.68 GB
+Test decoded 464 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 468 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 472 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 476 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 480 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 484 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 488 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 492 / 2625; batch 3.5s; peak 1.68 GB
+Test decoded 496 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 500 / 2625; batch 3.7s; peak 1.68 GB
+Test decoded 504 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 508 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 512 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 516 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 520 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 524 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 528 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 532 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 536 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 540 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 544 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 548 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 552 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 556 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 560 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 564 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 568 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 572 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 576 / 2625; batch 3.6s; peak 1.68 GB
+Test decoded 580 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 584 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 588 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 592 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 596 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 600 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 604 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 608 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 612 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 616 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 620 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 624 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 628 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 632 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 636 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 640 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 644 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 648 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 652 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 656 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 660 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 664 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 668 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 672 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 676 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 680 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 684 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 688 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 692 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 696 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 700 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 704 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 708 / 2625; batch 3.7s; peak 1.68 GB
+Test decoded 712 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 716 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 720 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 724 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 728 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 732 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 736 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 740 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 744 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 748 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 752 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 756 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 760 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 764 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 768 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 772 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 776 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 780 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 784 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 788 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 792 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 796 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 800 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 804 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 808 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 812 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 816 / 2625; batch 3.5s; peak 1.68 GB
+Test decoded 820 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 824 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 828 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 832 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 836 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 840 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 844 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 848 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 852 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 856 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 860 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 864 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 868 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 872 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 876 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 880 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 884 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 888 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 892 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 896 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 900 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 904 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 908 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 912 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 916 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 920 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 924 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 928 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 932 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 936 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 940 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 944 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 948 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 952 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 956 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 960 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 964 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 968 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 972 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 976 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 980 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 984 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 988 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 992 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 996 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 1000 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1004 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1008 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 1012 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 1016 / 2625; batch 1.5s; peak 1.68 GB
+Test decoded 1020 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1024 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1028 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 1032 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1036 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1040 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1044 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1048 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 1052 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1056 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1060 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1064 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1068 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1072 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1076 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1080 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1084 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1088 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1092 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1096 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 1100 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1104 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1108 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1112 / 2625; batch 3.0s; peak 1.68 GB
+Test decoded 1116 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1120 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1124 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1128 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 1132 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1136 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1140 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 1144 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1148 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1152 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1156 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 1160 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1164 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1168 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 1172 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1176 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1180 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1184 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 1188 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1192 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1196 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1200 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 1204 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 1208 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1212 / 2625; batch 10.0s; peak 1.68 GB
+Test decoded 1216 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1220 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 1224 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1228 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1232 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1236 / 2625; batch 1.6s; peak 1.68 GB
+Test decoded 1240 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 1244 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1248 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1252 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1256 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1260 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1264 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1268 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1272 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1276 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1280 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1284 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1288 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1292 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1296 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1300 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1304 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1308 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1312 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1316 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1320 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1324 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1328 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1332 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1336 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1340 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1344 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 1348 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1352 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1356 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1360 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1364 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1368 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1372 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 1376 / 2625; batch 3.7s; peak 1.68 GB
+Test decoded 1380 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1384 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1388 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1392 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1396 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1400 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 1404 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1408 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1412 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1416 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 1420 / 2625; batch 3.7s; peak 1.68 GB
+Test decoded 1424 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1428 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1432 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1436 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1440 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1444 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1448 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1452 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1456 / 2625; batch 3.5s; peak 1.68 GB
+Test decoded 1460 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1464 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1468 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1472 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1476 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1480 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1484 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1488 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1492 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1496 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1500 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1504 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1508 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1512 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1516 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1520 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1524 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1528 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1532 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1536 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1540 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1544 / 2625; batch 3.0s; peak 1.68 GB
+Test decoded 1548 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1552 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1556 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1560 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1564 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1568 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1572 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1576 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1580 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1584 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 1588 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 1592 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1596 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1600 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1604 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1608 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1612 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1616 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 1620 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1624 / 2625; batch 1.7s; peak 1.68 GB
+Test decoded 1628 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1632 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1636 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1640 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1644 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1648 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1652 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1656 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1660 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1664 / 2625; batch 2.7s; peak 1.68 GB
+Test decoded 1668 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1672 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1676 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1680 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1684 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1688 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1692 / 2625; batch 3.4s; peak 1.68 GB
+Test decoded 1696 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1700 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1704 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1708 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1712 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1716 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1720 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1724 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1728 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1732 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1736 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1740 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1744 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 1748 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1752 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1756 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1760 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1764 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1768 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1772 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1776 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1780 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1784 / 2625; batch 3.2s; peak 1.68 GB
+Test decoded 1788 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1792 / 2625; batch 2.3s; peak 1.68 GB
+Test decoded 1796 / 2625; batch 1.9s; peak 1.68 GB
+Test decoded 1800 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1804 / 2625; batch 2.2s; peak 1.68 GB
+Test decoded 1808 / 2625; batch 2.0s; peak 1.68 GB
+Test decoded 1812 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1816 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1820 / 2625; batch 2.1s; peak 1.68 GB
+Test decoded 1824 / 2625; batch 3.3s; peak 1.68 GB
+Test decoded 1828 / 2625; batch 1.8s; peak 1.68 GB
+Test decoded 1832 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 1836 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1840 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 1844 / 2625; batch 2.4s; peak 1.68 GB
+Test decoded 1848 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1852 / 2625; batch 2.6s; peak 1.68 GB
+Test decoded 1856 / 2625; batch 2.8s; peak 1.68 GB
+Test decoded 1860 / 2625; batch 2.9s; peak 1.68 GB
+Test decoded 1864 / 2625; batch 2.5s; peak 1.68 GB
+Test decoded 1868 / 2625; batch 3.1s; peak 1.68 GB
+Test decoded 1872 / 2625; batch 2.7s; peak 1.68 GB
+Cached view dino 336 region
+Cached view dino 448 region
+Cached view tuned 336 multi
+Cached view tuned 448 multi
+Cached view v3 384 multi
+Test decoded 1876 / 2625; batch 2.9s; peak 0.36 GB
+Test decoded 1880 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 1884 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 1888 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 1892 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 1896 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 1900 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 1904 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 1908 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 1912 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 1916 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 1920 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 1924 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 1928 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 1932 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 1936 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 1940 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 1944 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 1948 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 1952 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 1956 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 1960 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 1964 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 1968 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 1972 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 1976 / 2625; batch 1.9s; peak 0.36 GB
+Test decoded 1980 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 1984 / 2625; batch 1.9s; peak 0.36 GB
+Test decoded 1988 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 1992 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 1996 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2000 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2004 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2008 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2012 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2016 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2020 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2024 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2028 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2032 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2036 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2040 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2044 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2048 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2052 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2056 / 2625; batch 213.4s; peak 0.36 GB
+Test decoded 2060 / 2625; batch 3.2s; peak 0.36 GB
+Test decoded 2064 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2068 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2072 / 2625; batch 2.7s; peak 0.36 GB
+Test decoded 2076 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2080 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2084 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2088 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2092 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2096 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2100 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2104 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2108 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2112 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2116 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2120 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2124 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2128 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2132 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2136 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2140 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2144 / 2625; batch 2.9s; peak 0.36 GB
+Test decoded 2148 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2152 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2156 / 2625; batch 1.9s; peak 0.36 GB
+Test decoded 2160 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2164 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2168 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2172 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2176 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2180 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2184 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2188 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2192 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2196 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2200 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2204 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2208 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2212 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2216 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2220 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2224 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2228 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2232 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2236 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2240 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2244 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2248 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2252 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2256 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2260 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2264 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2268 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2272 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2276 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2280 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2284 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2288 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2292 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2296 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2300 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2304 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2308 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2312 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2316 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2320 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2324 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2328 / 2625; batch 3.0s; peak 0.36 GB
+Test decoded 2332 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2336 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2340 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2344 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2348 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2352 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2356 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2360 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2364 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2368 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2372 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2376 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2380 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2384 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2388 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2392 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2396 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2400 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2404 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2408 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2412 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2416 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2420 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2424 / 2625; batch 25.5s; peak 0.36 GB
+Test decoded 2428 / 2625; batch 54.0s; peak 0.36 GB
+Test decoded 2432 / 2625; batch 3.3s; peak 0.36 GB
+Test decoded 2436 / 2625; batch 3.3s; peak 0.36 GB
+Test decoded 2440 / 2625; batch 2.7s; peak 0.36 GB
+Test decoded 2444 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2448 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2452 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2456 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2460 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2464 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2468 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2472 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2476 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2480 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2484 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2488 / 2625; batch 2.7s; peak 0.36 GB
+Test decoded 2492 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2496 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2500 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2504 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2508 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2512 / 2625; batch 2.7s; peak 0.36 GB
+Test decoded 2516 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2520 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2524 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2528 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2532 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2536 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2540 / 2625; batch 2.3s; peak 0.36 GB
+Test decoded 2544 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2548 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2552 / 2625; batch 2.2s; peak 0.36 GB
+Test decoded 2556 / 2625; batch 2.7s; peak 0.36 GB
+Test decoded 2560 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2564 / 2625; batch 2.7s; peak 0.36 GB
+Test decoded 2568 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2572 / 2625; batch 2.4s; peak 0.36 GB
+Test decoded 2576 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2580 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2584 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2588 / 2625; batch 2.8s; peak 0.36 GB
+Test decoded 2592 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2596 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2600 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2604 / 2625; batch 2.6s; peak 0.36 GB
+Test decoded 2608 / 2625; batch 2.0s; peak 0.36 GB
+Test decoded 2612 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2616 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2620 / 2625; batch 2.1s; peak 0.36 GB
+Test decoded 2624 / 2625; batch 2.5s; peak 0.36 GB
+Test decoded 2625 / 2625; batch 1.7s; peak 0.36 GB
+{
+  "seconds": 755.9999999999998,
+  "sha256": "c3994b03dbbe4f9f2aecd0d4048d14252c88646b049f0446a9d0eea4ca749118",
+  "split": "Test",
+  "matching": 2576,
+  "different": 49,
+  "submitted_sha256": "709bb97d29cc5aa7c76d6d57a59bb4d397c5597e59e636063b189dccfb960346"
+}

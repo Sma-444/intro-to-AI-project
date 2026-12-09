@@ -1,0 +1,55 @@
+Original batch probe q6reg336 offset=0: 8.6s; max feature delta 0.016144
+Original batch probe q6reg336 offset=80: 9.5s; max feature delta 0.016602
+Original batch probe q6reg336 offset=160: 8.6s; max feature delta 0.022949
+Original batch probe q6reg448 offset=0: 11.6s; max feature delta 0.024475
+Original batch probe q6reg448 offset=80: 11.2s; max feature delta 0.018555
+Original batch probe q6reg448 offset=160: 10.7s; max feature delta 0.023438
+Original batch probe q6joint offset=0: 4.9s; max feature delta 0.015625
+Original batch probe q6joint offset=80: 5.1s; max feature delta 0.015625
+Original batch probe q6joint offset=160: 4.2s; max feature delta 0.015625
+Original batch probe q6joint448 offset=0: 6.8s; max feature delta 0.000000
+Original batch probe q6joint448 offset=80: 6.8s; max feature delta 0.000000
+Original batch probe q6joint448 offset=160: 7.0s; max feature delta 0.000000
+Original batch probe v3full4 offset=0: 4.5s; max feature delta 0.031250
+Original batch probe v3full4 offset=80: 4.6s; max feature delta 0.425781
+Original batch probe v3full4 offset=160: 4.7s; max feature delta 0.082031
+Diagnostic batch=24, offset=24, 8.2s
+Diagnostic batch=24, offset=144, 7.7s
+Diagnostic batch=24, offset=216, 8.1s
+{
+  "method": "Recompute original image batches of 80; decode at original global batch boundaries of 24; unchanged checkpoint and global sampling offsets.",
+  "total_changed": 49,
+  "diagnosed_count": 3,
+  "cases": [
+    {
+      "image_id": "test_00029",
+      "index": 28,
+      "batch": 24,
+      "original_run": "a group of pink flamingos stand on a rock.",
+      "repeated": "a group of pink flamingos stand on a rock.",
+      "submitted": "a group of pink flamingos stand on a sand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00151",
+      "index": 150,
+      "batch": 24,
+      "original_run": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "repeated": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "submitted": "a little boy in a red shirt is sitting at a table with a plate of food in his hand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00224",
+      "index": 223,
+      "batch": 24,
+      "original_run": "a brown and white cow is laying on the sand.",
+      "repeated": "two brown and white cow is laying on the sand.",
+      "submitted": "two brown and white cow is laying on the sand.",
+      "same_as_repeat": false,
+      "same_as_submitted": true
+    }
+  ]
+}

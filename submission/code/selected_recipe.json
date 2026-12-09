@@ -1,0 +1,212 @@
+{
+  "encoders": {
+    "dino": {
+      "source": "weights/base",
+      "precision": "int6"
+    },
+    "tuned": {
+      "parent": "dino",
+      "delta": "runs/fullbase336m/t14/delta.pt"
+    },
+    "v3": {
+      "bundle": "runs/v3full4/encoder.pt"
+    }
+  },
+  "views": {
+    "q6reg336": {
+      "encoder": "dino",
+      "size": 336,
+      "levels": "region",
+      "augment": [
+        [
+          336,
+          false
+        ],
+        [
+          336,
+          true
+        ],
+        [
+          392,
+          false
+        ],
+        [
+          280,
+          true
+        ]
+      ]
+    },
+    "q6reg448": {
+      "encoder": "dino",
+      "size": 448,
+      "levels": "region",
+      "augment": [
+        [
+          448,
+          false
+        ],
+        [
+          448,
+          true
+        ],
+        [
+          392,
+          false
+        ],
+        [
+          504,
+          true
+        ]
+      ]
+    },
+    "q6joint": {
+      "encoder": "tuned",
+      "size": 336,
+      "levels": "multi",
+      "augment": [
+        [
+          336,
+          false
+        ],
+        [
+          336,
+          true
+        ],
+        [
+          392,
+          false
+        ],
+        [
+          280,
+          true
+        ]
+      ]
+    },
+    "v3full4": {
+      "encoder": "v3",
+      "size": 384,
+      "levels": "multi",
+      "augment": [
+        [
+          384,
+          false
+        ],
+        [
+          384,
+          true
+        ],
+        [
+          320,
+          false
+        ],
+        [
+          448,
+          true
+        ]
+      ]
+    },
+    "q6joint448": {
+      "encoder": "tuned",
+      "size": 448,
+      "levels": "multi",
+      "augment": [
+        [
+          448,
+          false
+        ],
+        [
+          448,
+          true
+        ],
+        [
+          392,
+          false
+        ],
+        [
+          504,
+          true
+        ]
+      ]
+    }
+  },
+  "heads": [
+    {
+      "view": "q6joint",
+      "path": "runs/fullbase336m/t14/head.pt"
+    },
+    {
+      "view": "q6reg336",
+      "path": "runs/seqregion336/s5.pt"
+    },
+    {
+      "path": "runs/full448/t12/head.pt",
+      "view": "q6joint448"
+    },
+    {
+      "view": "v3full4",
+      "path": "runs/fullv3_base384m/t20/head.pt"
+    }
+  ],
+  "verifier": {
+    "view": "q6joint",
+    "path": "runs/target14/verify24.pt"
+  },
+  "extra": {
+    "samples": 192,
+    "diverse": true,
+    "guided": true,
+    "verifiers": [
+      {
+        "view": "q6reg336",
+        "path": "runs/region336/verify24.pt"
+      },
+      {
+        "view": "v3full4",
+        "path": "runs/v3course/verify24.pt"
+      }
+    ],
+    "graders": [
+      {
+        "view": "q6joint",
+        "path": "runs/target14/oof14.pt"
+      },
+      {
+        "view": "q6reg336",
+        "path": "runs/region336/oof14.pt"
+      }
+    ],
+    "concepts": [
+      {
+        "view": "q6joint",
+        "path": "runs/target14/concept50.pt"
+      },
+      {
+        "view": "q6reg448",
+        "path": "runs/region448/concept50.pt"
+      },
+      {
+        "view": "v3full4",
+        "path": "runs/v3course/concept50.pt"
+      }
+    ],
+    "roles": [
+      {
+        "view": "q6joint",
+        "path": "runs/target14/roles32.pt"
+      },
+      {
+        "view": "v3full4",
+        "path": "runs/v3course/roles32.pt"
+      }
+    ],
+    "denoisers": [
+      {
+        "view": "q6reg336",
+        "path": "runs/region336/denoise30.pt"
+      }
+    ]
+  },
+  "beam": 8,
+  "mode": "risk30",
+  "compact": true
+}

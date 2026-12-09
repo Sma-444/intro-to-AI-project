@@ -1,0 +1,342 @@
+{
+  "sources": [
+    "base",
+    "v3_base"
+  ],
+  "steps": [
+    {
+      "name": "features_base336m",
+      "module": "features",
+      "args": "--data DATA --encoder weights/base --precision int8 --size 336 --levels multi --batch 96 --workers 10 --flip-training --out runs/base336m",
+      "outputs": [
+        "runs/base336m/Training.pt",
+        "runs/base336m/flip.pt",
+        "runs/base336m/Validation.pt"
+      ]
+    },
+    {
+      "name": "train_base336m",
+      "module": "train",
+      "args": "--data DATA --cache runs/base336m --out runs/base336m --size 336 --epochs 40 --seed 3011 --dropout 0.2 --save 6 10 16 24 32",
+      "outputs": [
+        "runs/base336m/e32.pt",
+        "runs/base336m/e6.pt",
+        "runs/base336m/e40.pt",
+        "runs/base336m/e10.pt",
+        "runs/base336m/e16.pt",
+        "runs/base336m/e24.pt"
+      ]
+    },
+    {
+      "name": "verifier_base336m",
+      "module": "verifier",
+      "args": "--data DATA --cache runs/base336m --out runs/base336m --batch 512 --epochs 36",
+      "outputs": [
+        "runs/base336m/verify24.pt"
+      ]
+    },
+    {
+      "name": "features_region336",
+      "module": "features",
+      "args": "--data DATA --encoder weights/base --precision int8 --size 336 --levels region --batch 64 --workers 10 --flip-training --out runs/region336",
+      "outputs": [
+        "runs/region336/Training.pt",
+        "runs/region336/flip.pt",
+        "runs/region336/Validation.pt"
+      ]
+    },
+    {
+      "name": "train_region336",
+      "module": "train",
+      "args": "--data DATA --cache runs/region336 --out runs/region336 --size 336 --epochs 60 --seed 8011 --dropout 0.3 --save 20 35 50",
+      "outputs": [
+        "runs/region336/e50.pt",
+        "runs/region336/e35.pt",
+        "runs/region336/e20.pt",
+        "runs/region336/e60.pt"
+      ]
+    },
+    {
+      "name": "verifier_region336",
+      "module": "verifier",
+      "args": "--data DATA --cache runs/region336 --out runs/region336 --batch 512 --epochs 40",
+      "outputs": [
+        "runs/region336/verify24.pt"
+      ]
+    },
+    {
+      "name": "features_region448",
+      "module": "features",
+      "args": "--data DATA --encoder weights/base --precision int8 --size 448 --levels region --batch 64 --workers 10 --flip-training --out runs/region448",
+      "outputs": [
+        "runs/region448/Training.pt",
+        "runs/region448/flip.pt",
+        "runs/region448/Validation.pt"
+      ]
+    },
+    {
+      "name": "features_v3_base384m",
+      "module": "features",
+      "args": "--data DATA --encoder weights/v3_base --precision int8 --size 384 --levels multi --batch 96 --workers 10 --flip-training --out runs/v3_base384m",
+      "outputs": [
+        "runs/v3_base384m/Training.pt",
+        "runs/v3_base384m/flip.pt",
+        "runs/v3_base384m/Validation.pt"
+      ]
+    },
+    {
+      "name": "verifier_v3_base384m",
+      "module": "verifier",
+      "args": "--data DATA --cache runs/v3_base384m --out runs/v3_base384m --batch 512 --epochs 36",
+      "outputs": [
+        "runs/v3_base384m/verify24.pt"
+      ]
+    },
+    {
+      "name": "joint_base",
+      "module": "end_to_end",
+      "args": "--data DATA --encoder weights/base --size 336 --precision int8 --head runs/base336m/e16.pt --teacher runs/base336m/verify24.pt --out runs/fullbase336m --batch 80 --vision-lr .000032 --epochs 20",
+      "outputs": [
+        "runs/fullbase336m/t14/head.pt",
+        "runs/fullbase336m/t14/encoder.pt",
+        "runs/fullbase336m/t20/head.pt",
+        "runs/fullbase336m/t20/encoder.pt"
+      ]
+    },
+    {
+      "name": "delta14",
+      "module": "delta",
+      "args": "--parent weights/base --child runs/fullbase336m/t14/encoder.pt --out runs/fullbase336m/t14/delta.pt",
+      "outputs": [
+        "runs/fullbase336m/t14/delta.pt"
+      ]
+    },
+    {
+      "name": "target14_features",
+      "module": "cache_view",
+      "args": "--data DATA --encoder weights/base --delta runs/fullbase336m/t14/delta.pt --levels multi --augment 336 --out runs/target14 --splits Training Validation --training-flip --batch 112",
+      "outputs": [
+        "runs/target14/Training.pt",
+        "runs/target14/Validation.pt",
+        "runs/target14/flip.pt"
+      ]
+    },
+    {
+      "name": "verifier_target14",
+      "module": "verifier",
+      "args": "--data DATA --cache runs/target14 --out runs/target14 --batch 512 --epochs 36",
+      "outputs": [
+        "runs/target14/verify24.pt"
+      ]
+    },
+    {
+      "name": "high_resolution",
+      "module": "end_to_end",
+      "args": "--data DATA --encoder weights/base --init-bundle runs/fullbase336m/t20/encoder.pt --head runs/fullbase336m/t20/head.pt --teacher runs/target14/verify24.pt --size 448 --batch 100 --vision-lr .000013 --head-lr .00013 --seed 12448 --epochs 24 --save 6 12 18 24 --out runs/full448",
+      "outputs": [
+        "runs/full448/t6/head.pt",
+        "runs/full448/t6/encoder.pt",
+        "runs/full448/t12/head.pt",
+        "runs/full448/t12/encoder.pt",
+        "runs/full448/t18/head.pt",
+        "runs/full448/t18/encoder.pt",
+        "runs/full448/t24/head.pt",
+        "runs/full448/t24/encoder.pt"
+      ]
+    },
+    {
+      "name": "grader_region336",
+      "module": "grader",
+      "args": "--data DATA --cache runs/region336 --teacher runs/region336/verify24.pt --out runs/region336 --batch 256 --epochs 36",
+      "outputs": [
+        "runs/region336/grader24.pt"
+      ]
+    },
+    {
+      "name": "concepts_region448",
+      "module": "concepts",
+      "args": "--data DATA --cache runs/region448 --out runs/region448 --epochs 50 --batch 384",
+      "outputs": [
+        "runs/region448/concept50.pt"
+      ]
+    },
+    {
+      "name": "concepts_target14",
+      "module": "concepts",
+      "args": "--data DATA --cache runs/target14 --out runs/target14 --epochs 50 --batch 512",
+      "outputs": [
+        "runs/target14/concept50.pt"
+      ]
+    },
+    {
+      "name": "roles_target14",
+      "module": "roles",
+      "args": "--data DATA --cache runs/target14 --out runs/target14 --batch 384",
+      "outputs": [
+        "runs/target14/roles32.pt"
+      ]
+    },
+    {
+      "name": "grader_target14",
+      "module": "grader",
+      "args": "--data DATA --cache runs/target14 --teacher runs/target14/verify24.pt --out runs/target14 --batch 256 --epochs 24",
+      "outputs": [
+        "runs/target14/grader24.pt"
+      ]
+    },
+    {
+      "name": "sequence_region336",
+      "module": "sequence_train",
+      "args": "--data DATA --cache runs/region336 --head runs/region336/e35.pt --teacher runs/region336/verify24.pt --out runs/seqregion336 --epochs 10 --batch 96 --lr 7e-05",
+      "outputs": [
+        "runs/seqregion336/s5.pt"
+      ]
+    },
+    {
+      "name": "fit_fold0",
+      "module": "train",
+      "args": "--data DATA --cache runs/region336 --size 336 --out runs/fold0 --fold 0 --epochs 30 --save 30 --dropout .25 --seed 8100",
+      "outputs": [
+        "runs/fold0/e30.pt"
+      ]
+    },
+    {
+      "name": "fold0",
+      "module": "oof",
+      "args": "--data DATA --cache runs/region336 --fold 0 --head runs/fold0/e30.pt --out runs/fold0/candidates.pt",
+      "outputs": [
+        "runs/fold0/candidates.pt"
+      ]
+    },
+    {
+      "name": "fit_fold1",
+      "module": "train",
+      "args": "--data DATA --cache runs/region336 --size 336 --out runs/fold1 --fold 1 --epochs 30 --save 30 --dropout .25 --seed 8101",
+      "outputs": [
+        "runs/fold1/e30.pt"
+      ]
+    },
+    {
+      "name": "fold1",
+      "module": "oof",
+      "args": "--data DATA --cache runs/region336 --fold 1 --head runs/fold1/e30.pt --out runs/fold1/candidates.pt",
+      "outputs": [
+        "runs/fold1/candidates.pt"
+      ]
+    },
+    {
+      "name": "fit_fold2",
+      "module": "train",
+      "args": "--data DATA --cache runs/region336 --size 336 --out runs/fold2 --fold 2 --epochs 30 --save 30 --dropout .25 --seed 8102",
+      "outputs": [
+        "runs/fold2/e30.pt"
+      ]
+    },
+    {
+      "name": "fold2",
+      "module": "oof",
+      "args": "--data DATA --cache runs/region336 --fold 2 --head runs/fold2/e30.pt --out runs/fold2/candidates.pt",
+      "outputs": [
+        "runs/fold2/candidates.pt"
+      ]
+    },
+    {
+      "name": "rerank_region336",
+      "module": "oof_grader",
+      "args": "--data DATA --cache runs/region336 --start runs/region336/grader24.pt --teacher runs/base336m/verify24.pt runs/region336/verify24.pt runs/v3_base384m/verify24.pt --folds runs/fold0/candidates.pt runs/fold1/candidates.pt runs/fold2/candidates.pt --out runs/region336 --batch 192",
+      "outputs": [
+        "runs/region336/oof14.pt",
+        "runs/region336/oof24.pt"
+      ]
+    },
+    {
+      "name": "denoise_region336",
+      "module": "denoise",
+      "args": "--data DATA --cache runs/region336 --out runs/region336",
+      "outputs": [
+        "runs/region336/denoise30.pt"
+      ]
+    },
+    {
+      "name": "rerank_target14",
+      "module": "oof_grader",
+      "args": "--data DATA --cache runs/target14 --start runs/target14/grader24.pt --teacher runs/base336m/verify24.pt runs/target14/verify24.pt runs/region336/verify24.pt --folds runs/fold0/candidates.pt runs/fold1/candidates.pt runs/fold2/candidates.pt --out runs/target14 --batch 192",
+      "outputs": [
+        "runs/target14/oof14.pt",
+        "runs/target14/oof24.pt"
+      ]
+    },
+    {
+      "name": "train_v3_base384m",
+      "module": "train",
+      "args": "--data DATA --cache runs/v3_base384m --out runs/v3_base384m --size 384 --epochs 40 --seed 5102 --dropout 0.2 --save 6 10 16 24 32",
+      "outputs": [
+        "runs/v3_base384m/e32.pt",
+        "runs/v3_base384m/e6.pt",
+        "runs/v3_base384m/e40.pt",
+        "runs/v3_base384m/e10.pt",
+        "runs/v3_base384m/e16.pt",
+        "runs/v3_base384m/e24.pt"
+      ]
+    },
+    {
+      "name": "joint_v3",
+      "module": "end_to_end",
+      "args": "--data DATA --encoder weights/v3_base --size 384 --precision int8 --head runs/v3_base384m/e16.pt --teacher runs/v3_base384m/verify24.pt --out runs/fullv3_base384m --batch 64 --vision-lr .000028 --epochs 20",
+      "outputs": [
+        "runs/fullv3_base384m/t20/head.pt",
+        "runs/fullv3_base384m/t20/encoder.pt"
+      ]
+    },
+    {
+      "name": "compress_v3",
+      "module": "repack",
+      "args": "--source runs/fullv3_base384m/t20/encoder.pt --precision int4 --out runs/v3full4/encoder.pt",
+      "outputs": [
+        "runs/v3full4/encoder.pt"
+      ]
+    },
+    {
+      "name": "tuned_v3_features",
+      "module": "cache_view",
+      "args": "--data DATA --bundle runs/v3full4/encoder.pt --levels multi --augment 384 --out runs/v3course --splits Training Validation --training-flip --batch 100",
+      "outputs": [
+        "runs/v3course/Training.pt",
+        "runs/v3course/Validation.pt",
+        "runs/v3course/flip.pt"
+      ]
+    },
+    {
+      "name": "verifier_v3course",
+      "module": "verifier",
+      "args": "--data DATA --cache runs/v3course --out runs/v3course --batch 512 --epochs 36",
+      "outputs": [
+        "runs/v3course/verify24.pt"
+      ]
+    },
+    {
+      "name": "concepts_v3course",
+      "module": "concepts",
+      "args": "--data DATA --cache runs/v3course --out runs/v3course --epochs 50 --batch 512",
+      "outputs": [
+        "runs/v3course/concept50.pt"
+      ]
+    },
+    {
+      "name": "roles_v3course",
+      "module": "roles",
+      "args": "--data DATA --cache runs/v3course --out runs/v3course --batch 512",
+      "outputs": [
+        "runs/v3course/roles32.pt"
+      ]
+    },
+    {
+      "name": "assemble",
+      "module": "train_and_predict",
+      "args": "assemble --data DATA --recipe RECIPE --checkpoint model/final_model.pt",
+      "outputs": [
+        "model/final_model.pt"
+      ]
+    }
+  ]
+}

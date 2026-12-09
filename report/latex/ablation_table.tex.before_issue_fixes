@@ -1,0 +1,19 @@
+\paragraph{Testing the final score.}
+We zero one final-ranking weight while keeping the candidate pool and trained components fixed. All 2,500 full-score captions match independent inference, isolating final selection rather than training or candidate generation.
+\begin{table}[h]
+\caption{\textbf{Fixed-pool reranking ablation.} Validation mean and change from the full score; no retraining.}\label{tab:ablation}
+\centering\small
+\begin{tabular}{@{}lrr@{}}\toprule Removed term&Cosine&$\Delta$\\\midrule
+None (full score)&0.7436&--\\
+Likelihood&0.7390&-0.0047\\
+Word match&0.7441&+0.0005\\
+Sample consensus&0.7419&-0.0018\\
+Visual verifier&0.7411&-0.0026\\
+Sentence fit&0.7425&-0.0011\\
+Concept agreement&0.7398&-0.0038\\
+Role agreement&0.7430&-0.0006\\
+Denoising&0.7439&+0.0002\\
+\bottomrule\end{tabular}
+\end{table}
+
+Likelihood and concept removal cause the largest drops. Removing word match or denoising slightly raises the mean, but both paired 95\% intervals include zero; the selected weights are not uniformly beneficial.

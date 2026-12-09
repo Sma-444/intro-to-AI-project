@@ -1,0 +1,45 @@
+{
+  "image_id": "validation_01456",
+  "sha256": "25ee541c75220facdf3023cace16950fd25a0a1bd920bc2998b5a91573d30898",
+  "resized_side": 336,
+  "crop_side": 224,
+  "crops": [
+    {
+      "label": "A",
+      "box_xyxy": [
+        0,
+        0,
+        224,
+        224
+      ]
+    },
+    {
+      "label": "B",
+      "box_xyxy": [
+        112,
+        0,
+        336,
+        224
+      ]
+    },
+    {
+      "label": "C",
+      "box_xyxy": [
+        0,
+        112,
+        224,
+        336
+      ]
+    },
+    {
+      "label": "D",
+      "box_xyxy": [
+        112,
+        112,
+        336,
+        336
+      ]
+    }
+  ],
+  "notes": "Display of the 336px path: exact crop rectangles after square resizing; pixel normalization omitted for visualization. No attention map or new model outputs."
+}

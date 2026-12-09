@@ -1,0 +1,164 @@
+Encoding view dino 336 region
+  view pass size=336 levels=region flip=False
+    encoded 800/2500 in 22.1s
+    encoded 1600/2500 in 42.8s
+    encoded 2400/2500 in 64.0s
+    encoded 2500/2500 in 66.7s
+  encoded 2500 images in 66.9s
+  view pass size=336 levels=region flip=True
+    encoded 800/2500 in 18.0s
+    encoded 1600/2500 in 35.4s
+    encoded 2400/2500 in 52.8s
+    encoded 2500/2500 in 55.0s
+  encoded 2500 images in 55.2s
+  view pass size=392 levels=region flip=False
+    encoded 800/2500 in 23.0s
+    encoded 1600/2500 in 43.4s
+    encoded 2400/2500 in 63.7s
+    encoded 2500/2500 in 66.1s
+  encoded 2500 images in 66.3s
+  view pass size=280 levels=region flip=True
+    encoded 800/2500 in 15.6s
+    encoded 1600/2500 in 30.8s
+    encoded 2400/2500 in 45.8s
+    encoded 2500/2500 in 47.6s
+  encoded 2500 images in 47.8s
+Encoding view dino 448 region
+  view pass size=448 levels=region flip=False
+    encoded 800/2500 in 24.5s
+    encoded 1600/2500 in 49.5s
+    encoded 2400/2500 in 73.7s
+    encoded 2500/2500 in 76.8s
+  encoded 2500 images in 77.5s
+  view pass size=448 levels=region flip=True
+    encoded 800/2500 in 25.0s
+    encoded 1600/2500 in 54.9s
+    encoded 2400/2500 in 85.2s
+    encoded 2500/2500 in 88.9s
+  encoded 2500 images in 89.6s
+  view pass size=392 levels=region flip=False
+    encoded 800/2500 in 21.4s
+    encoded 1600/2500 in 43.7s
+    encoded 2400/2500 in 64.6s
+    encoded 2500/2500 in 67.7s
+  encoded 2500 images in 67.8s
+  view pass size=504 levels=region flip=True
+    encoded 800/2500 in 29.1s
+    encoded 1600/2500 in 57.4s
+    encoded 2400/2500 in 86.0s
+    encoded 2500/2500 in 89.7s
+  encoded 2500 images in 89.9s
+Cached view dino 336 region
+Encoding view dino 448 region
+  view pass size=448 levels=region flip=False
+    encoded 800/2500 in 24.0s
+    encoded 1600/2500 in 48.2s
+    encoded 2400/2500 in 72.8s
+    encoded 2500/2500 in 76.0s
+  encoded 2500 images in 76.1s
+  view pass size=448 levels=region flip=True
+    encoded 800/2500 in 23.6s
+    encoded 1600/2500 in 48.5s
+    encoded 2400/2500 in 72.9s
+    encoded 2500/2500 in 76.9s
+  encoded 2500 images in 77.0s
+  view pass size=392 levels=region flip=False
+    encoded 800/2500 in 21.6s
+    encoded 1600/2500 in 42.1s
+    encoded 2400/2500 in 62.7s
+    encoded 2500/2500 in 65.2s
+  encoded 2500 images in 65.3s
+  view pass size=504 levels=region flip=True
+Traceback (most recent call last):
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\reproduce.py", line 133, in <module>
+    main()
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\reproduce.py", line 108, in main
+    entry.predict(argparse.Namespace(checkpoint=checkpoint, data=FINAL/'AIAA2205Project',
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\final\Group_ID\code\train_and_predict.py", line 211, in predict
+    caches[view] = encode_view(
+                   ^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\reproduce.py", line 86, in cached_view
+    value=original_encode_view(model,paths,config,*args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\final\Group_ID\code\vision.py", line 274, in encode_view
+    f = encode(
+        ^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\reproduce.py", line 75, in encode_progress
+    value=original_encode(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\final\Group_ID\code\vision.py", line 261, in encode
+    result.append(visual_tokens(model, images, size, levels).half().cpu())
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\reproduce.py", line 60, in visual_progress
+    value = original_visual_tokens(model, images, size, levels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\final\Group_ID\code\vision.py", line 184, in visual_tokens
+    return region_tokens(model, images, size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\final\Group_ID\code\region.py", line 10, in region_tokens
+    full = visual_tokens(model, images, size, "multi")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\reproduce.py", line 60, in visual_progress
+    value = original_visual_tokens(model, images, size, levels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\final\Group_ID\code\vision.py", line 215, in visual_tokens
+    out = model(images, output_hidden_states=levels == "multi")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\utils\generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\models\dinov2\modeling_dinov2.py", line 534, in forward
+    encoder_outputs: BaseModelOutput = self.encoder(
+                                       ^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\models\dinov2\modeling_dinov2.py", line 422, in forward
+    hidden_states = layer_module(hidden_states, layer_head_mask)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\models\dinov2\modeling_dinov2.py", line 400, in forward
+    layer_output = self.mlp(layer_output)
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\models\dinov2\modeling_dinov2.py", line 345, in forward
+    hidden_state = self.activation(hidden_state)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\HKUST�γ�\AI\Introduction to AI\AIAA2205Project\reproduction_20261208\.venv\Lib\site-packages\transformers\activations.py", line 85, in forward
+    return self.act(input)
+           ^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 608.00 MiB. GPU 0 has a total capacity of 7.96 GiB of which 0 bytes is free. Of the allocated memory 5.90 GiB is allocated by PyTorch, and 1.56 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

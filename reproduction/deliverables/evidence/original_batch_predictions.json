@@ -1,0 +1,37 @@
+{
+  "method": "Recompute original image batches of 80; decode at original global batch boundaries of 24; unchanged checkpoint and global sampling offsets.",
+  "total_changed": 49,
+  "diagnosed_count": 3,
+  "cases": [
+    {
+      "image_id": "test_00029",
+      "index": 28,
+      "batch": 24,
+      "original_run": "a group of pink flamingos stand on a rock.",
+      "repeated": "a group of pink flamingos stand on a rock.",
+      "submitted": "a group of pink flamingos stand on a sand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00151",
+      "index": 150,
+      "batch": 24,
+      "original_run": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "repeated": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "submitted": "a little boy in a red shirt is sitting at a table with a plate of food in his hand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00224",
+      "index": 223,
+      "batch": 24,
+      "original_run": "a brown and white cow is laying on the sand.",
+      "repeated": "two brown and white cow is laying on the sand.",
+      "submitted": "two brown and white cow is laying on the sand.",
+      "same_as_repeat": false,
+      "same_as_submitted": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+--- before
++++ after
+@@ -10,7 +10,7 @@
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-With one reference per image, accurate captions can emphasize different details. We train four word-level caption heads on 12,000 course pairs and select their proposals using visual and linguistic evidence. Regional DINOv2 features and an adapted DINOv3 encoder fit in a 182.35 MB checkpoint, below the 200 MB limit. Mean sentence-embedding cosine is 0.7436 on 2,500 validation images. Holding two caption heads fixed, sampling and visual verification improve similarity from 0.7019 to 0.7173.
++An image can support several accurate descriptions, while the AIAA 2205 benchmark supplies one reference per image. We train word-level caption generators on 12,000 image--sentence pairs and rank their proposals using evidence about visible subjects, actions, and attributes. The final system combines regional DINOv2 features and a separately adapted DINOv3 encoder in a 182.35 MB checkpoint, within the 200 MB limit. It achieves a mean sentence-embedding cosine similarity of 0.7436 on all 2,500 validation images. With two caption generators held fixed, adding sampled descriptions and a visual verifier improves validation similarity from 0.7019 to 0.7173.
+ \end{abstract}
+ \section{What the reference describes}
+ The 10,713 distinct training captions average 10.42 words, each reflecting one writer's choice of details. We study both generating plausible sentences and selecting one that agrees with the reference.
+@@ -19,9 +19,9 @@
+ \section{From image patches to words}
+ Four independent caption heads propose alternatives, and visual and linguistic evidence select the final caption (Figure~\ref{fig:system}). Heads 1 and 3 share an adapted DINOv2-B~\cite{oquab} at 336 and 448 pixels. Head 2 uses frozen DINOv2-B for the full image and four crops; head 4 uses adapted DINOv3-B~\cite{simeoni} at 384 pixels. The full-frame view retains a global token and a pooled $6\times6$ patch grid.
+ 
+-Each head uses two Transformer decoder layers~\cite{vaswani} to attend to the word prefix and 256-dimensional visual tokens. Its 1,417-token vocabulary contains training words occurring at least twice and four special tokens. To encourage relevant word content, we add $2[1-\cos(g(x),b(c))]$ to next-token cross entropy. Here $g(x)$ predicts word content from global and mean spatial features, while $b(c)$ is a normalized word-presence vector weighted by training-corpus inverse document frequency.
++Each head uses two Transformer decoder layers~\cite{vaswani} to attend to the word prefix and 256-dimensional visual tokens. Its 1,417-token vocabulary contains training words occurring at least twice and four special tokens. To encourage word content, we add $2[1-\cos(g(x),b(c))]$ to next-token cross entropy. $g(x)$ predicts word content from global and mean spatial features; $b(c)$ is a normalized word-presence vector weighted by training inverse document frequency.
+ 
+-Beam search, sampling, and training-caption retrieval seed the candidate pool. We retain these originals and add variants by recombining subjects and predicates or replacing a word. Scoring complete sentences lets visual evidence resolve alternatives that next-token likelihood alone may not distinguish.
++Beam search, sampling, and training-caption retrieval seed the candidate pool. We retain these originals and add variants by recombining subjects and predicates or replacing a word. Scoring sentences lets visual evidence resolve alternatives that next-token likelihood may not distinguish.
+ \begin{figure*}[t]
+ \centering\includegraphics[width=\textwidth]{figures/architecture.pdf}
+ \caption{\textbf{Four-head image captioning.} (a) Visual encoders and caption heads. (b) Candidate construction. (c) Selection on a validation image. (d) Autoregressive decoding inside one head. Dashed purple arrows carry visual features to retrieval and scoring.}\label{fig:system}
+@@ -33,12 +33,12 @@
+ \[
+ S_{\mathrm{val}}=\frac{1}{2500}\sum_{i=1}^{2500} e(p_i)^\top e(r_i).
+ \]
+-The evaluator compares validation outputs; it does not supply pretrained text representations to the generator or its scorers.
++The evaluator compares validation outputs; it supplies no pretrained text representations to the generator or scorers.
+ 
+ \paragraph{Training and spatial evidence.}
+ We lowercase captions, preserving internal apostrophes and hyphens. Initial baseline heads freeze the encoder and use teacher forcing, smoothing 0.05, dropout 0.2, AdamW decay 0.015, two warm-up epochs, decoder learning rate 0.0013 with cosine decay, batches of 256, and gradient clipping at norm 2. Comparisons fix decoder size and reuse cached features. Training flips exclude captions with directional words.
+ 
+-Four overlapping corner crops preserve local evidence (Figure~\ref{fig:regions}). Each spans two-thirds of the image dimensions and yields a $3\times3$ tile after resizing to 224 pixels. Per-cell 64-bin RGB histograms supply color; full-frame features retain context.
++Four overlapping corner crops preserve evidence (Figure~\ref{fig:regions}). Each spans two-thirds of each dimension and yields a $3\times3$ tile after resizing to 224 pixels. Per-cell 64-bin RGB histograms supply color; full-frame features retain context.
+ \begin{figure}[h]
+ \centering\includegraphics[width=\linewidth]{figures/regions.pdf}
+ \caption{\textbf{Actual regional inputs.} Validation image 01456 after square resizing, with four crop boxes and their corresponding views. Each crop $\rightarrow224$ px $\rightarrow3\times3$ pooled tokens; full-frame features are retained.}\label{fig:regions}

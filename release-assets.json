@@ -1,0 +1,14 @@
+﻿[
+    {
+        "name":  "final_model.pt",
+        "group":  "final-model",
+        "bytes":  182345621,
+        "sha256":  "e3169bf91b073cb5becc14a6f81955aa13bbd5e9dcb1559750d3ecf57828042d"
+    },
+    {
+        "name":  "Group1-as-submitted.zip",
+        "group":  "final-submission",
+        "bytes":  168696523,
+        "sha256":  "07419a7c6de5cf271cf0dff2de8eff15a089305f017a80a02b1ed209f01e6d44"
+    }
+]

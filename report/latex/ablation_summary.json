@@ -1,0 +1,99 @@
+{
+  "n": 2500,
+  "bootstrap_replicates": 10000,
+  "seed": 20261209,
+  "baseline_matches_all_prior_captions": true,
+  "method": "Fixed candidate pool; zero only one final-ranking coefficient; all upstream candidate proposals and trained components retained; no tuning/retraining.",
+  "results": [
+    {
+      "term": "full",
+      "mean": 0.7436184001274407,
+      "changed": 0,
+      "delta": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "term": "likelihood",
+      "mean": 0.7389530995711684,
+      "changed": 1069,
+      "delta": -0.0046653005562722685,
+      "delta_ci95": [
+        -0.0068646012443676595,
+        -0.0025075886739045383
+      ]
+    },
+    {
+      "term": "word_match",
+      "mean": 0.7441245868749916,
+      "changed": 183,
+      "delta": 0.0005061867475509643,
+      "delta_ci95": [
+        -0.0006252591335773467,
+        0.0016290311443805693
+      ]
+    },
+    {
+      "term": "consensus",
+      "mean": 0.7418630296595394,
+      "changed": 507,
+      "delta": -0.00175537046790123,
+      "delta_ci95": [
+        -0.004067073149085045,
+        0.0005173504106700411
+      ]
+    },
+    {
+      "term": "verifier",
+      "mean": 0.7410643328465522,
+      "changed": 606,
+      "delta": -0.0025540672808885573,
+      "delta_ci95": [
+        -0.00456336618475616,
+        -0.0006248882037401206
+      ]
+    },
+    {
+      "term": "sentence_fit",
+      "mean": 0.7425128921426832,
+      "changed": 586,
+      "delta": -0.0011055079847574233,
+      "delta_ci95": [
+        -0.0031240895020216704,
+        0.0009304244967550031
+      ]
+    },
+    {
+      "term": "concept",
+      "mean": 0.7398491778887808,
+      "changed": 815,
+      "delta": -0.003769222238659859,
+      "delta_ci95": [
+        -0.006254014527648687,
+        -0.001290443968102336
+      ]
+    },
+    {
+      "term": "role",
+      "mean": 0.743007826564461,
+      "changed": 183,
+      "delta": -0.0006105735629796982,
+      "delta_ci95": [
+        -0.001969415219575167,
+        0.0007401972083747378
+      ]
+    },
+    {
+      "term": "denoising",
+      "mean": 0.7438608415670693,
+      "changed": 95,
+      "delta": 0.00024244143962860108,
+      "delta_ci95": [
+        -0.000629209941625595,
+        0.001166517639458179
+      ]
+    }
+  ]
+}

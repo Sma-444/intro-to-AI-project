@@ -1,0 +1,122 @@
+{
+  "target_ids": [
+    "test_00029",
+    "test_00151",
+    "test_00224"
+  ],
+  "groups": [
+    0,
+    80,
+    160
+  ],
+  "image_batch": 80,
+  "decode_batch": 24,
+  "method": "Exact original sorted image batch boundaries; unused CUDA cache released before each pass; original model math unchanged.",
+  "feature_differences": [
+    {
+      "view": "q6reg336",
+      "start": 0,
+      "max_abs": 0.016143798828125,
+      "mean_abs": 0.0001782941399142146,
+      "changed_fraction": 0.4537380635738373
+    },
+    {
+      "view": "q6reg336",
+      "start": 80,
+      "max_abs": 0.0166015625,
+      "mean_abs": 0.00017688237130641937,
+      "changed_fraction": 0.4513856768608093
+    },
+    {
+      "view": "q6reg336",
+      "start": 160,
+      "max_abs": 0.02294921875,
+      "mean_abs": 0.00018256137263961136,
+      "changed_fraction": 0.4575026333332062
+    },
+    {
+      "view": "q6reg448",
+      "start": 0,
+      "max_abs": 0.02447509765625,
+      "mean_abs": 8.306545350933447e-05,
+      "changed_fraction": 0.1466013491153717
+    },
+    {
+      "view": "q6reg448",
+      "start": 80,
+      "max_abs": 0.0185546875,
+      "mean_abs": 8.246186916949227e-05,
+      "changed_fraction": 0.14583593606948853
+    },
+    {
+      "view": "q6reg448",
+      "start": 160,
+      "max_abs": 0.0234375,
+      "mean_abs": 8.499209798173979e-05,
+      "changed_fraction": 0.1478520929813385
+    },
+    {
+      "view": "q6joint",
+      "start": 0,
+      "max_abs": 0.015625,
+      "mean_abs": 0.00011788397387135774,
+      "changed_fraction": 0.39760318398475647
+    },
+    {
+      "view": "q6joint",
+      "start": 80,
+      "max_abs": 0.015625,
+      "mean_abs": 0.00011633367103058845,
+      "changed_fraction": 0.39490649104118347
+    },
+    {
+      "view": "q6joint",
+      "start": 160,
+      "max_abs": 0.015625,
+      "mean_abs": 0.00011632293171714991,
+      "changed_fraction": 0.3970305621623993
+    },
+    {
+      "view": "q6joint448",
+      "start": 0,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "changed_fraction": 0.0
+    },
+    {
+      "view": "q6joint448",
+      "start": 80,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "changed_fraction": 0.0
+    },
+    {
+      "view": "q6joint448",
+      "start": 160,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "changed_fraction": 0.0
+    },
+    {
+      "view": "v3full4",
+      "start": 0,
+      "max_abs": 0.03125,
+      "mean_abs": 0.000320106657454744,
+      "changed_fraction": 0.7125926613807678
+    },
+    {
+      "view": "v3full4",
+      "start": 80,
+      "max_abs": 0.42578125,
+      "mean_abs": 0.0003681166854221374,
+      "changed_fraction": 0.714989185333252
+    },
+    {
+      "view": "v3full4",
+      "start": 160,
+      "max_abs": 0.08203125,
+      "mean_abs": 0.0003360741538926959,
+      "changed_fraction": 0.7192856669425964
+    }
+  ]
+}

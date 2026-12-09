@@ -1,0 +1,1073 @@
+Diagnostic batch=4, offset=28, 2.2s
+Diagnostic batch=4, offset=148, 1.8s
+Diagnostic batch=4, offset=220, 2.0s
+Diagnostic batch=4, offset=320, 1.9s
+Diagnostic batch=4, offset=348, 1.9s
+Diagnostic batch=4, offset=408, 1.7s
+Diagnostic batch=4, offset=416, 1.9s
+Diagnostic batch=4, offset=480, 1.9s
+Diagnostic batch=4, offset=484, 1.8s
+Diagnostic batch=4, offset=576, 1.8s
+Diagnostic batch=4, offset=620, 1.7s
+Diagnostic batch=4, offset=684, 1.6s
+Diagnostic batch=4, offset=712, 1.7s
+Diagnostic batch=4, offset=748, 1.7s
+Diagnostic batch=4, offset=760, 1.9s
+Diagnostic batch=4, offset=772, 2.2s
+Diagnostic batch=4, offset=1140, 1.9s
+Diagnostic batch=4, offset=1176, 1.8s
+Diagnostic batch=4, offset=1224, 1.8s
+Diagnostic batch=4, offset=1276, 1.8s
+Diagnostic batch=4, offset=1288, 1.9s
+Diagnostic batch=4, offset=1316, 1.6s
+Diagnostic batch=4, offset=1344, 2.0s
+Diagnostic batch=4, offset=1440, 2.0s
+Diagnostic batch=4, offset=1572, 1.9s
+Diagnostic batch=4, offset=1664, 2.0s
+Diagnostic batch=4, offset=1776, 2.4s
+Diagnostic batch=4, offset=1796, 2.0s
+Diagnostic batch=4, offset=1876, 1.9s
+Diagnostic batch=4, offset=1936, 2.3s
+Diagnostic batch=4, offset=1944, 2.3s
+Diagnostic batch=4, offset=1952, 1.9s
+Diagnostic batch=4, offset=2048, 2.0s
+Diagnostic batch=4, offset=2120, 2.0s
+Diagnostic batch=4, offset=2168, 1.8s
+Diagnostic batch=4, offset=2248, 1.8s
+Diagnostic batch=4, offset=2260, 2.2s
+Diagnostic batch=4, offset=2344, 1.8s
+Diagnostic batch=4, offset=2356, 1.9s
+Diagnostic batch=4, offset=2388, 2.0s
+Diagnostic batch=4, offset=2416, 2.3s
+Diagnostic batch=4, offset=2424, 1.8s
+Diagnostic batch=4, offset=2448, 2.0s
+Diagnostic batch=4, offset=2492, 1.8s
+Diagnostic batch=4, offset=2560, 2.1s
+Diagnostic batch=4, offset=2588, 2.1s
+Diagnostic batch=24, offset=24, 8.3s
+Diagnostic batch=24, offset=144, 8.1s
+Diagnostic batch=24, offset=216, 7.8s
+Diagnostic batch=24, offset=312, 8.9s
+Diagnostic batch=24, offset=336, 8.7s
+Diagnostic batch=24, offset=408, 12.3s
+Diagnostic batch=24, offset=480, 8.8s
+Diagnostic batch=24, offset=576, 8.8s
+Diagnostic batch=24, offset=600, 10.1s
+Diagnostic batch=24, offset=672, 8.7s
+Diagnostic batch=24, offset=696, 9.0s
+Diagnostic batch=24, offset=744, 8.7s
+Diagnostic batch=24, offset=768, 8.8s
+Diagnostic batch=24, offset=1128, 8.7s
+Diagnostic batch=24, offset=1176, 8.7s
+Diagnostic batch=24, offset=1224, 8.8s
+Diagnostic batch=24, offset=1272, 17.6s
+Diagnostic batch=24, offset=1296, 13.5s
+Diagnostic batch=24, offset=1344, 8.8s
+Diagnostic batch=24, offset=1440, 9.1s
+Diagnostic batch=24, offset=1560, 8.5s
+Diagnostic batch=24, offset=1656, 8.8s
+Diagnostic batch=24, offset=1776, 8.6s
+Diagnostic batch=24, offset=1872, 8.5s
+Diagnostic batch=24, offset=1920, 8.0s
+Diagnostic batch=24, offset=1944, 8.8s
+Diagnostic batch=24, offset=2040, 8.7s
+Diagnostic batch=24, offset=2112, 8.5s
+Diagnostic batch=24, offset=2160, 8.6s
+Diagnostic batch=24, offset=2232, 8.3s
+Diagnostic batch=24, offset=2256, 8.5s
+Diagnostic batch=24, offset=2328, 8.6s
+Diagnostic batch=24, offset=2352, 8.6s
+Diagnostic batch=24, offset=2376, 8.3s
+Diagnostic batch=24, offset=2400, 7.6s
+Diagnostic batch=24, offset=2424, 8.5s
+Diagnostic batch=24, offset=2448, 8.3s
+Diagnostic batch=24, offset=2472, 8.4s
+Diagnostic batch=24, offset=2544, 7.9s
+Diagnostic batch=24, offset=2568, 8.5s
+{
+  "method": "Same checkpoint and cached image features; repeat original decode batch 4, then decode batch 24; keep global sampling offsets.",
+  "total_changed": 49,
+  "diagnosed_count": 49,
+  "cases": [
+    {
+      "image_id": "test_00029",
+      "index": 28,
+      "batch": 4,
+      "original_run": "a group of pink flamingos stand on a rock.",
+      "repeated": "a group of pink flamingos stand on a rock.",
+      "submitted": "a group of pink flamingos stand on a sand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00151",
+      "index": 150,
+      "batch": 4,
+      "original_run": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "repeated": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "submitted": "a little boy in a red shirt is sitting at a table with a plate of food in his hand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00224",
+      "index": 223,
+      "batch": 4,
+      "original_run": "a brown and white cow is laying on the sand.",
+      "repeated": "a brown and white cow is laying on the sand.",
+      "submitted": "two brown and white cow is laying on the sand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00321",
+      "index": 320,
+      "batch": 4,
+      "original_run": "a man in a black shirt and a man are sitting at a table with a glass of beer.",
+      "repeated": "a man in a black shirt and a man are sitting at a table with a glass of beer.",
+      "submitted": "a man in a black shirt and a man in a black shirt are sitting at a table with a drink.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00350",
+      "index": 349,
+      "batch": 4,
+      "original_run": "a man walking past a red brick building with a sign.",
+      "repeated": "a man walking past a red brick building with a sign.",
+      "submitted": "a person is walking past a brick building with a red sign in front of it.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00412",
+      "index": 411,
+      "batch": 4,
+      "original_run": "a motorcyclist in a red motorcyclist on a track.",
+      "repeated": "a motorcyclist in a red motorcyclist on a track.",
+      "submitted": "a motorcyclist in a red motorcyclist is on a track.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00418",
+      "index": 417,
+      "batch": 4,
+      "original_run": "a man is sitting in a chair and sitting on a red chair.",
+      "repeated": "a man is sitting in a chair and sitting on a red chair.",
+      "submitted": "a man is sitting in a red chair and white chair.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00484",
+      "index": 483,
+      "batch": 4,
+      "original_run": "a man is laying on a chair in front of a computer.",
+      "repeated": "a man is laying on a chair in front of a computer.",
+      "submitted": "a man is laying on a black chair in front of a person.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00485",
+      "index": 484,
+      "batch": 4,
+      "original_run": "a woman stands in front of a stone sign.",
+      "repeated": "a woman stands in front of a stone sign.",
+      "submitted": "a woman stands in front of a statue of a sign.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00486",
+      "index": 485,
+      "batch": 4,
+      "original_run": "a train is coming down the woods.",
+      "repeated": "a train is coming down the woods.",
+      "submitted": "a train is passing through a train coming down the woods.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00580",
+      "index": 579,
+      "batch": 4,
+      "original_run": "a green and white motorbike is on display in a drawing of a crowd.",
+      "repeated": "a green and white motorbike is on display in a drawing of a crowd.",
+      "submitted": "a green and white motorbike is on display on a crowd of people.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00624",
+      "index": 623,
+      "batch": 4,
+      "original_run": "a man in a blue boat is floating on a boat.",
+      "repeated": "a man in a blue boat is floating on a boat.",
+      "submitted": "a man in a blue boat is floating on the water.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00686",
+      "index": 685,
+      "batch": 4,
+      "original_run": "a little boy sits on a motorcycle.",
+      "repeated": "a little boy sits on a motorcycle.",
+      "submitted": "a little boy is sitting on a motorcycle.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00715",
+      "index": 714,
+      "batch": 4,
+      "original_run": "a man in a white jacket is standing in his hand.",
+      "repeated": "a man in a white jacket is standing in his hand.",
+      "submitted": "a man in a white jacket is standing in front of a cigarette.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00751",
+      "index": 750,
+      "batch": 4,
+      "original_run": "a man and a woman are sitting on the beach.",
+      "repeated": "a man and a woman are sitting on the beach.",
+      "submitted": "a man is sitting on a yellow kayak on the beach.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00762",
+      "index": 761,
+      "batch": 4,
+      "original_run": "a group of people are working on computers in front of computer monitors.",
+      "repeated": "a group of people are working on computers in front of computer monitors.",
+      "submitted": "a group of people are working on computers in front of computer.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00774",
+      "index": 773,
+      "batch": 4,
+      "original_run": "a woman takes a picture of a man on a taking a picture of another man with a camera.",
+      "repeated": "a woman takes a picture of a man on a taking a picture of another man with a camera.",
+      "submitted": "a man and a woman are taking a picture of a man with a camera.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01144",
+      "index": 1143,
+      "batch": 4,
+      "original_run": "a man in a white shirt is sitting on a couch.",
+      "repeated": "a man in a white shirt is sitting on a couch.",
+      "submitted": "a man in a white shirt is sitting on a chair.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01180",
+      "index": 1179,
+      "batch": 4,
+      "original_run": "a man is playing with a group of people in a baseball.",
+      "repeated": "a man is playing with a group of people in a baseball.",
+      "submitted": "a man playing a baseball with a group of people.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01227",
+      "index": 1226,
+      "batch": 4,
+      "original_run": "a little girl with a yellow eyes is sleeping on a ledge.",
+      "repeated": "a little girl with a yellow eyes is sleeping on a ledge.",
+      "submitted": "a little girl with yellow eyes is sleeping on a rock.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01278",
+      "index": 1277,
+      "batch": 4,
+      "original_run": "a seagull is sitting on the roof of a body of water near the ocean.",
+      "repeated": "a seagull is sitting on the roof of a body of water near the ocean.",
+      "submitted": "a seagull is sitting on a rock water near the ocean.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01290",
+      "index": 1289,
+      "batch": 4,
+      "original_run": "three men are sitting at a table with front of it.",
+      "repeated": "three men are sitting at a table with front of it.",
+      "submitted": "a group of people sit at a table in front of a building.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01317",
+      "index": 1316,
+      "batch": 4,
+      "original_run": "a screen of a car seat of a car.",
+      "repeated": "a screen of a car seat of a car.",
+      "submitted": "a screen car is seat of a car.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01347",
+      "index": 1346,
+      "batch": 4,
+      "original_run": "a woman and a little boy are sitting on a rock in front of a river.",
+      "repeated": "a woman and a little boy are sitting on a rock in front of a river.",
+      "submitted": "a woman and a little boy are sitting on a river in front of a river.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01441",
+      "index": 1440,
+      "batch": 4,
+      "original_run": "a man and a woman are playing a stage in front of a screen.",
+      "repeated": "a man and a woman are playing a stage in front of a screen.",
+      "submitted": "a man and a woman are playing instruments in front of a screen.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01574",
+      "index": 1573,
+      "batch": 4,
+      "original_run": "a woman stands next to a bicycle in front of a building.",
+      "repeated": "a woman stands next to a bicycle in front of a building.",
+      "submitted": "a woman stands next to a bicycle in front of a brick building.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01667",
+      "index": 1666,
+      "batch": 4,
+      "original_run": "a table with a bottle of food and a bottle of beer.",
+      "repeated": "a table with a bottle of food and a bottle of beer.",
+      "submitted": "a bottle of food a table with a bottle of beer and a plate of food.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01778",
+      "index": 1777,
+      "batch": 4,
+      "original_run": "a woman is walking a little girl in a cart.",
+      "repeated": "a woman is walking a little girl in a cart.",
+      "submitted": "a woman with a little girl is walking a cart.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01780",
+      "index": 1779,
+      "batch": 4,
+      "original_run": "two people are riding horses through a dirt path.",
+      "repeated": "two people are riding horses through a dirt path.",
+      "submitted": "two people are riding horses down a dirt path.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01798",
+      "index": 1797,
+      "batch": 4,
+      "original_run": "two white birds stand on the water.",
+      "repeated": "two white birds stand on the water.",
+      "submitted": "two white birds stand on the shore of a body of water.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01879",
+      "index": 1878,
+      "batch": 4,
+      "original_run": "a yellow and blue train is passing by a white train.",
+      "repeated": "a yellow and blue train is passing by a white train.",
+      "submitted": "a yellow and blue train is passing by a train.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01937",
+      "index": 1936,
+      "batch": 4,
+      "original_run": "a seen of a brick building with a tree in front of it.",
+      "repeated": "a seen of a brick building with a tree in front of it.",
+      "submitted": "a trees is castle past a tree in front of a brick building.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01946",
+      "index": 1945,
+      "batch": 4,
+      "original_run": "a woman in a green tank top is drinking a green cup and drinking from a green cup.",
+      "repeated": "a woman in a green tank top is drinking a green cup and drinking from a green cup.",
+      "submitted": "a woman in a green tank top is drinking a green cup and a green cup of coffee.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01953",
+      "index": 1952,
+      "batch": 4,
+      "original_run": "a little girl with long hair is playing the grass.",
+      "repeated": "a little girl with long hair is playing the grass.",
+      "submitted": "a little girl with red hair is playing the grass.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02049",
+      "index": 2048,
+      "batch": 4,
+      "original_run": "two men are sitting at a table and one is talking on a cellphone.",
+      "repeated": "two men are sitting at a table and one is talking on a cellphone.",
+      "submitted": "a man is talking on a cellphone while sitting at a table with a glass of beer.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02124",
+      "index": 2123,
+      "batch": 4,
+      "original_run": "a woman with a black hair is taking a picture of her camera.",
+      "repeated": "a woman with a black hair is taking a picture of her camera.",
+      "submitted": "a woman with a black hair is taking a picture of a woman with a camera.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02170",
+      "index": 2169,
+      "batch": 4,
+      "original_run": "a man in a red boat is in the ocean.",
+      "repeated": "a man in a red boat is in the ocean.",
+      "submitted": "a man in a red jacket is riding a boat on the ocean.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02172",
+      "index": 2171,
+      "batch": 4,
+      "original_run": "a man in a red jacket is taking a picture of a body of water.",
+      "repeated": "a man in a red jacket is taking a picture of a body of water.",
+      "submitted": "a man in a red jacket is taking a picture of a lake.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02249",
+      "index": 2248,
+      "batch": 4,
+      "original_run": "a kitchen room with a red couch and a wooden staircase.",
+      "repeated": "a kitchen room with a red couch and a wooden staircase.",
+      "submitted": "a kitchen with a red wall and a white room.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02262",
+      "index": 2261,
+      "batch": 4,
+      "original_run": "a person is standing in front of a window with a white person standing in the background.",
+      "repeated": "a person is standing in front of a window with a white person standing in the background.",
+      "submitted": "a person is standing in front of a white window.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02347",
+      "index": 2346,
+      "batch": 4,
+      "original_run": "a man in a blue shirt is running on a track.",
+      "repeated": "a man in a blue shirt is running on a track.",
+      "submitted": "a man in a blue shirt is running on a bench.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02359",
+      "index": 2358,
+      "batch": 4,
+      "original_run": "a black and white photo of a train engine train track.",
+      "repeated": "a black and white photo of a train engine train track.",
+      "submitted": "a black and white photo of a train on a track.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02389",
+      "index": 2388,
+      "batch": 4,
+      "original_run": "a man in a black shirt stands in front of a stone wall.",
+      "repeated": "a man in a black shirt stands in front of a stone wall.",
+      "submitted": "a man in a black shirt is standing in front of a stone wall of a ocean.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02418",
+      "index": 2417,
+      "batch": 4,
+      "original_run": "a man is standing in a room with a room in the corner of the room.",
+      "repeated": "a man is standing in a room with a room in the corner of the room.",
+      "submitted": "a man is standing in a room with a ceiling in the corner of it.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02428",
+      "index": 2427,
+      "batch": 4,
+      "original_run": "a group of motorcyclists are riding on a street.",
+      "repeated": "a group of motorcyclists are riding on a street.",
+      "submitted": "a group of motorcyclists are riding motorcycles in a street.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02449",
+      "index": 2448,
+      "batch": 4,
+      "original_run": "a group of motorcycles are parked in a parking lot.",
+      "repeated": "a group of motorcycles are parked in a parking lot.",
+      "submitted": "a group of motorcycles are parked motorcycle in a parking lot.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02495",
+      "index": 2494,
+      "batch": 4,
+      "original_run": "a black dog with a red collar is sticking its tongue hanging out.",
+      "repeated": "a black dog with a red collar is sticking its tongue hanging out.",
+      "submitted": "a black dog with a red collar is sticking its tongue out.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02563",
+      "index": 2562,
+      "batch": 4,
+      "original_run": "a brown and black cat is laying on a white bed.",
+      "repeated": "a brown and black cat is laying on a white bed.",
+      "submitted": "a closeup of a brown cat's face.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02591",
+      "index": 2590,
+      "batch": 4,
+      "original_run": "a black and white photo of a group of people are walking on a bench.",
+      "repeated": "a black and white photo of a group of people are walking on a bench.",
+      "submitted": "a black and white photo of a group of people are walking under a bench.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00029",
+      "index": 28,
+      "batch": 24,
+      "original_run": "a group of pink flamingos stand on a rock.",
+      "repeated": "a group of pink flamingos stand on a rock.",
+      "submitted": "a group of pink flamingos stand on a sand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00151",
+      "index": 150,
+      "batch": 24,
+      "original_run": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "repeated": "a little boy in a red shirt is sitting at a table with a bowl of food in his hand.",
+      "submitted": "a little boy in a red shirt is sitting at a table with a plate of food in his hand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00224",
+      "index": 223,
+      "batch": 24,
+      "original_run": "a brown and white cow is laying on the sand.",
+      "repeated": "a brown and white cow is laying on the sand.",
+      "submitted": "two brown and white cow is laying on the sand.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00321",
+      "index": 320,
+      "batch": 24,
+      "original_run": "a man in a black shirt and a man are sitting at a table with a glass of beer.",
+      "repeated": "a man in a black shirt and a man are sitting at a table with a glass of beer.",
+      "submitted": "a man in a black shirt and a man in a black shirt are sitting at a table with a drink.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00350",
+      "index": 349,
+      "batch": 24,
+      "original_run": "a man walking past a red brick building with a sign.",
+      "repeated": "a man walking past a red brick building with a sign.",
+      "submitted": "a person is walking past a brick building with a red sign in front of it.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00412",
+      "index": 411,
+      "batch": 24,
+      "original_run": "a motorcyclist in a red motorcyclist on a track.",
+      "repeated": "a motorcyclist in a red motorcyclist on a track.",
+      "submitted": "a motorcyclist in a red motorcyclist is on a track.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00418",
+      "index": 417,
+      "batch": 24,
+      "original_run": "a man is sitting in a chair and sitting on a red chair.",
+      "repeated": "a man is sitting in a chair and sitting on a red chair.",
+      "submitted": "a man is sitting in a red chair and white chair.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00484",
+      "index": 483,
+      "batch": 24,
+      "original_run": "a man is laying on a chair in front of a computer.",
+      "repeated": "a man is laying on a chair in front of a computer.",
+      "submitted": "a man is laying on a black chair in front of a person.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00485",
+      "index": 484,
+      "batch": 24,
+      "original_run": "a woman stands in front of a stone sign.",
+      "repeated": "a woman stands in front of a stone sign.",
+      "submitted": "a woman stands in front of a statue of a sign.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00486",
+      "index": 485,
+      "batch": 24,
+      "original_run": "a train is coming down the woods.",
+      "repeated": "a train is coming down the woods.",
+      "submitted": "a train is passing through a train coming down the woods.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00580",
+      "index": 579,
+      "batch": 24,
+      "original_run": "a green and white motorbike is on display in a drawing of a crowd.",
+      "repeated": "a green and white motorbike is on display in a drawing of a crowd.",
+      "submitted": "a green and white motorbike is on display on a crowd of people.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00624",
+      "index": 623,
+      "batch": 24,
+      "original_run": "a man in a blue boat is floating on a boat.",
+      "repeated": "a man in a blue boat is floating on a boat.",
+      "submitted": "a man in a blue boat is floating on the water.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00686",
+      "index": 685,
+      "batch": 24,
+      "original_run": "a little boy sits on a motorcycle.",
+      "repeated": "a little boy sits on a motorcycle.",
+      "submitted": "a little boy is sitting on a motorcycle.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00715",
+      "index": 714,
+      "batch": 24,
+      "original_run": "a man in a white jacket is standing in his hand.",
+      "repeated": "a man in a white jacket is standing in his hand.",
+      "submitted": "a man in a white jacket is standing in front of a cigarette.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00751",
+      "index": 750,
+      "batch": 24,
+      "original_run": "a man and a woman are sitting on the beach.",
+      "repeated": "a man and a woman are sitting on the beach.",
+      "submitted": "a man is sitting on a yellow kayak on the beach.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00762",
+      "index": 761,
+      "batch": 24,
+      "original_run": "a group of people are working on computers in front of computer monitors.",
+      "repeated": "a group of people are working on computers in front of computer monitors.",
+      "submitted": "a group of people are working on computers in front of computer.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_00774",
+      "index": 773,
+      "batch": 24,
+      "original_run": "a woman takes a picture of a man on a taking a picture of another man with a camera.",
+      "repeated": "a woman takes a picture of a man on a taking a picture of another man with a camera.",
+      "submitted": "a man and a woman are taking a picture of a man with a camera.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01144",
+      "index": 1143,
+      "batch": 24,
+      "original_run": "a man in a white shirt is sitting on a couch.",
+      "repeated": "a man in a white shirt is sitting on a couch.",
+      "submitted": "a man in a white shirt is sitting on a chair.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01180",
+      "index": 1179,
+      "batch": 24,
+      "original_run": "a man is playing with a group of people in a baseball.",
+      "repeated": "a man is playing with a group of people in a baseball.",
+      "submitted": "a man playing a baseball with a group of people.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01227",
+      "index": 1226,
+      "batch": 24,
+      "original_run": "a little girl with a yellow eyes is sleeping on a ledge.",
+      "repeated": "a little girl with a yellow eyes is sleeping on a ledge.",
+      "submitted": "a little girl with yellow eyes is sleeping on a rock.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01278",
+      "index": 1277,
+      "batch": 24,
+      "original_run": "a seagull is sitting on the roof of a body of water near the ocean.",
+      "repeated": "a seagull is sitting on the roof of a body of water near the ocean.",
+      "submitted": "a seagull is sitting on a rock water near the ocean.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01290",
+      "index": 1289,
+      "batch": 24,
+      "original_run": "three men are sitting at a table with front of it.",
+      "repeated": "three men are sitting at a table with front of it.",
+      "submitted": "a group of people sit at a table in front of a building.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01317",
+      "index": 1316,
+      "batch": 24,
+      "original_run": "a screen of a car seat of a car.",
+      "repeated": "a screen of a car seat of a car.",
+      "submitted": "a screen car is seat of a car.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01347",
+      "index": 1346,
+      "batch": 24,
+      "original_run": "a woman and a little boy are sitting on a rock in front of a river.",
+      "repeated": "a woman and a little boy are sitting on a rock in front of a river.",
+      "submitted": "a woman and a little boy are sitting on a river in front of a river.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01441",
+      "index": 1440,
+      "batch": 24,
+      "original_run": "a man and a woman are playing a stage in front of a screen.",
+      "repeated": "a man and a woman are playing a stage in front of a screen.",
+      "submitted": "a man and a woman are playing instruments in front of a screen.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01574",
+      "index": 1573,
+      "batch": 24,
+      "original_run": "a woman stands next to a bicycle in front of a building.",
+      "repeated": "a woman stands next to a bicycle in front of a building.",
+      "submitted": "a woman stands next to a bicycle in front of a brick building.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01667",
+      "index": 1666,
+      "batch": 24,
+      "original_run": "a table with a bottle of food and a bottle of beer.",
+      "repeated": "a table with a bottle of food and a bottle of beer.",
+      "submitted": "a bottle of food a table with a bottle of beer and a plate of food.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01778",
+      "index": 1777,
+      "batch": 24,
+      "original_run": "a woman is walking a little girl in a cart.",
+      "repeated": "a woman is walking a little girl in a cart.",
+      "submitted": "a woman with a little girl is walking a cart.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01780",
+      "index": 1779,
+      "batch": 24,
+      "original_run": "two people are riding horses through a dirt path.",
+      "repeated": "two people are riding horses through a dirt path.",
+      "submitted": "two people are riding horses down a dirt path.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01798",
+      "index": 1797,
+      "batch": 24,
+      "original_run": "two white birds stand on the water.",
+      "repeated": "two white birds stand on the water.",
+      "submitted": "two white birds stand on the shore of a body of water.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01879",
+      "index": 1878,
+      "batch": 24,
+      "original_run": "a yellow and blue train is passing by a white train.",
+      "repeated": "a yellow and blue train is passing by a white train.",
+      "submitted": "a yellow and blue train is passing by a train.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01937",
+      "index": 1936,
+      "batch": 24,
+      "original_run": "a seen of a brick building with a tree in front of it.",
+      "repeated": "a seen of a brick building with a tree in front of it.",
+      "submitted": "a trees is castle past a tree in front of a brick building.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01946",
+      "index": 1945,
+      "batch": 24,
+      "original_run": "a woman in a green tank top is drinking a green cup and drinking from a green cup.",
+      "repeated": "a woman in a green tank top is drinking a green cup and drinking from a green cup.",
+      "submitted": "a woman in a green tank top is drinking a green cup and a green cup of coffee.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_01953",
+      "index": 1952,
+      "batch": 24,
+      "original_run": "a little girl with long hair is playing the grass.",
+      "repeated": "a little girl with long hair is playing the grass.",
+      "submitted": "a little girl with red hair is playing the grass.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02049",
+      "index": 2048,
+      "batch": 24,
+      "original_run": "two men are sitting at a table and one is talking on a cellphone.",
+      "repeated": "two men are sitting at a table and one is talking on a cellphone.",
+      "submitted": "a man is talking on a cellphone while sitting at a table with a glass of beer.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02124",
+      "index": 2123,
+      "batch": 24,
+      "original_run": "a woman with a black hair is taking a picture of her camera.",
+      "repeated": "a woman with a black hair is taking a picture of her camera.",
+      "submitted": "a woman with a black hair is taking a picture of a woman with a camera.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02170",
+      "index": 2169,
+      "batch": 24,
+      "original_run": "a man in a red boat is in the ocean.",
+      "repeated": "a man in a red boat is in the ocean.",
+      "submitted": "a man in a red jacket is riding a boat on the ocean.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02172",
+      "index": 2171,
+      "batch": 24,
+      "original_run": "a man in a red jacket is taking a picture of a body of water.",
+      "repeated": "a man in a red jacket is taking a picture of a body of water.",
+      "submitted": "a man in a red jacket is taking a picture of a lake.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02249",
+      "index": 2248,
+      "batch": 24,
+      "original_run": "a kitchen room with a red couch and a wooden staircase.",
+      "repeated": "a kitchen room with a red couch and a wooden staircase.",
+      "submitted": "a kitchen with a red wall and a white room.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02262",
+      "index": 2261,
+      "batch": 24,
+      "original_run": "a person is standing in front of a window with a white person standing in the background.",
+      "repeated": "a person is standing in front of a window with a white person standing in the background.",
+      "submitted": "a person is standing in front of a white window.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02347",
+      "index": 2346,
+      "batch": 24,
+      "original_run": "a man in a blue shirt is running on a track.",
+      "repeated": "a man in a blue shirt is running on a track.",
+      "submitted": "a man in a blue shirt is running on a bench.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02359",
+      "index": 2358,
+      "batch": 24,
+      "original_run": "a black and white photo of a train engine train track.",
+      "repeated": "a black and white photo of a train engine train track.",
+      "submitted": "a black and white photo of a train on a track.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02389",
+      "index": 2388,
+      "batch": 24,
+      "original_run": "a man in a black shirt stands in front of a stone wall.",
+      "repeated": "a man in a black shirt stands in front of a stone wall.",
+      "submitted": "a man in a black shirt is standing in front of a stone wall of a ocean.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02418",
+      "index": 2417,
+      "batch": 24,
+      "original_run": "a man is standing in a room with a room in the corner of the room.",
+      "repeated": "a man is standing in a room with a room in the corner of the room.",
+      "submitted": "a man is standing in a room with a ceiling in the corner of it.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02428",
+      "index": 2427,
+      "batch": 24,
+      "original_run": "a group of motorcyclists are riding on a street.",
+      "repeated": "a group of motorcyclists are riding on a street.",
+      "submitted": "a group of motorcyclists are riding motorcycles in a street.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02449",
+      "index": 2448,
+      "batch": 24,
+      "original_run": "a group of motorcycles are parked in a parking lot.",
+      "repeated": "a group of motorcycles are parked in a parking lot.",
+      "submitted": "a group of motorcycles are parked motorcycle in a parking lot.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02495",
+      "index": 2494,
+      "batch": 24,
+      "original_run": "a black dog with a red collar is sticking its tongue hanging out.",
+      "repeated": "a black dog with a red collar is sticking its tongue hanging out.",
+      "submitted": "a black dog with a red collar is sticking its tongue out.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02563",
+      "index": 2562,
+      "batch": 24,
+      "original_run": "a brown and black cat is laying on a white bed.",
+      "repeated": "a brown and black cat is laying on a white bed.",
+      "submitted": "a closeup of a brown cat's face.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    },
+    {
+      "image_id": "test_02591",
+      "index": 2590,
+      "batch": 24,
+      "original_run": "a black and white photo of a group of people are walking on a bench.",
+      "repeated": "a black and white photo of a group of people are walking on a bench.",
+      "submitted": "a black and white photo of a group of people are walking under a bench.",
+      "same_as_repeat": true,
+      "same_as_submitted": false
+    }
+  ]
+}
