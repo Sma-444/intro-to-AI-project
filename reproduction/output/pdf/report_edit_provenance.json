@@ -1,0 +1,52 @@
+{
+  "selected_rows": [
+    {
+      "image_id": "validation_00607",
+      "reference": "a man in a white t - shirt is walking up a hill with a pine cone in his hand.",
+      "prediction": "a man in a white t - shirt is standing in a field.",
+      "cosine": "0.48848551511764526",
+      "rank": 251,
+      "percentile": 10.004001600640256
+    },
+    {
+      "image_id": "validation_00843",
+      "reference": "a person on a bike is jumping through the air.",
+      "prediction": "a person on a bike is jumping through the woods.",
+      "cosine": "0.7620233297348022",
+      "rank": 1250,
+      "percentile": 49.97999199679872
+    },
+    {
+      "image_id": "validation_01456",
+      "reference": "a blue and yellow train is parked in front of a building.",
+      "prediction": "a blue and yellow train is parked in front of a blue building.",
+      "cosine": "0.9889131784439087",
+      "rank": 2249,
+      "percentile": 89.95598239295718
+    }
+  ],
+  "choice": {
+    "scored_file": "Validation_ib16_db4/validation_scored.csv",
+    "image_id": "validation_00843",
+    "title": "Different emphasis",
+    "output_highlights": [
+      "through the woods"
+    ],
+    "reference_highlights": [
+      "through the air"
+    ],
+    "selection_rule": "Select the closest visually verified alternative to the 50th percentile. This is rank 1250 of 2500, the lower of the two central observations. The other central observation, rank 1251, is the disputed original dog/cat example. Percentile uses 100*(rank-1)/(n-1), rounded to the nearest integer for display.",
+    "visual_check": "The photo visibly shows a cyclist and bicycle airborne among trees. Both the original reference and reproduced prediction are visually supported. Do not characterize this example as a counting failure or an invented setting.",
+    "analysis": "Figure 4 illustrates errors and differences in emphasis. In (a), the model identifies the white T-shirt but changes walking uphill to standing and omits the pine cone. In (b), both captions describe a cyclist jumping. The reference emphasizes being airborne; the model emphasizes the woods. Both fit the image, showing that reference similarity is not identical to visual correctness. In (c), the model adds a color for the building.",
+    "conclusion": "A frozen image encoder and a small language decoder provide a workable starting point for the one-caption regime. The clearest gain in the matched comparison comes from deciding among several plausible sentences after they are complete. The final system reaches 0.7436 validation cosine. Remaining differences involve choices of action, relation, and descriptive emphasis, especially in longer human-centered references."
+  },
+  "source_sha256": "22638f1ad98cb1f94446e87a8f67097e79c41e7107ed54c8b81bc7b169b6abe8",
+  "revised_sha256": "8c36ed0608c1959623883e336852c20e23641db961fc4439ad5bf4bd863fbdd9",
+  "unchanged_pages": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "source_scores": "E:\\HKUST\u8bfe\u7a0b\\AI\\Introduction to AI\\AIAA2205Project\\reproduction_20261208\\Validation_ib16_db4\\validation_scored.csv"
+}

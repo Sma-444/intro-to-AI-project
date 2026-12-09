@@ -1,0 +1,8 @@
+usage: train_and_predict.py [-h] {train,assemble,predict} ...
+
+positional arguments:
+  {train,assemble,predict}
+    train               Rebuild the selected model from course training data.
+
+options:
+  -h, --help            show this help message and exit

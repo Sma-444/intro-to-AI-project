@@ -1,0 +1,625 @@
+{
+  "candidate_comparison": {
+    "only_Group_ID": [],
+    "only_Group_1": [],
+    "different": [
+      "report.pdf"
+    ]
+  },
+  "inventory": {
+    "code/adapt.py": {
+      "bytes": 1838,
+      "sha256": "987eb3525021607a2f2673d89a1542b88ac5227dc0626b233df03dd87e208785"
+    },
+    "code/average.py": {
+      "bytes": 1318,
+      "sha256": "d02cb3e9aa9a9575a858b5b9c89a1701446a2ce5f3120c9c38a6d1facfda477b"
+    },
+    "code/average_v3.py": {
+      "bytes": 1461,
+      "sha256": "a1ca05493afcd47969d934a14c0d9d38c95cf1f0d0aa21bdc3d8714f328430ef"
+    },
+    "code/cache_view.py": {
+      "bytes": 2412,
+      "sha256": "44b4454050931189c2477a4ba7a34bd676c4fef3eb443a7b7d78b26b54c77df1"
+    },
+    "code/caption.py": {
+      "bytes": 4146,
+      "sha256": "15a47062430f378a8f9ceb63a0ddd4b2d289e5ca24f02f5b6a7014d8d4cf552a"
+    },
+    "code/caption_distill.py": {
+      "bytes": 4676,
+      "sha256": "7eb1dcb341918c6ae04e533302ddcb81cec0901b5a191b644d161481eefd7c78"
+    },
+    "code/compact.py": {
+      "bytes": 900,
+      "sha256": "06c9e6e4051e93700abee9d7f7ae5d1c1f95bfc60ddd4f67ae7fff2e5d17eee7"
+    },
+    "code/compose.py": {
+      "bytes": 5897,
+      "sha256": "7c56ed610978e5e18e5053a6f2d297c1431d46531a38f3df4c5b912906d0fb8e"
+    },
+    "code/concepts.py": {
+      "bytes": 9806,
+      "sha256": "9f8ce2ca72999ee0c1fb63b1824689f12cc9e853e7af86342dde6a5cf7a709b3"
+    },
+    "code/decoding.py": {
+      "bytes": 8992,
+      "sha256": "efd267d99992b5f3d5f36942d3cd64de22459c32660d8316dd829f0fcb08505e"
+    },
+    "code/delta.py": {
+      "bytes": 2229,
+      "sha256": "af92d5815cbcd69d6b56e3fa19556b05c4c5b5f6ac82a3f33214661522a194c9"
+    },
+    "code/denoise.py": {
+      "bytes": 9654,
+      "sha256": "4c3ecf736bacffd0b4825e3a4911afb4f7c709f9a3892a164cb8e0fa86725d8a"
+    },
+    "code/distill.py": {
+      "bytes": 5146,
+      "sha256": "3c173fb8be4644adb6ac6059f5d7a3b9209f3979e192ee056a39c3ab39ff8ce5"
+    },
+    "code/editor.py": {
+      "bytes": 5496,
+      "sha256": "d634f5c5d5189636339c3a58bbe25a053294ff83fc607e0116f4d744c293fb65"
+    },
+    "code/end_to_end.py": {
+      "bytes": 8137,
+      "sha256": "fdfe3632651afdedea78d3f65df97e91ddbdc0838a651e4ca8418ef3f6c60021"
+    },
+    "code/ensemble_distill.py": {
+      "bytes": 6419,
+      "sha256": "9b229166f74f6f4f567d826b5f5cedf3d489db4c40bf7cd02a41f78151190016"
+    },
+    "code/features.py": {
+      "bytes": 1676,
+      "sha256": "5961bc5fb2d36f8bb37092ea60f58a184cf39fd95470372cd266984163f57dc6"
+    },
+    "code/finetune.py": {
+      "bytes": 7560,
+      "sha256": "d4fc6d65656cbb8ff144a201285a36083111bd5b6906169e6c21d2d7c81fccde"
+    },
+    "code/focus.py": {
+      "bytes": 4695,
+      "sha256": "a3bcb70d4043ca74aae9a4ded4090f1b5c8ecc56d43b9d43d5ae496327a3be3f"
+    },
+    "code/fuse.py": {
+      "bytes": 1060,
+      "sha256": "5209f00f0707b3aad8c6cfdf7ad3897caf2d855691ae8d0de8c77f8a04e92278"
+    },
+    "code/grader.py": {
+      "bytes": 7111,
+      "sha256": "b2b4a8871712cd3db25d53a7fbaffccf1209811eda6efbf0b121f546f092fd6a"
+    },
+    "code/joint_verify.py": {
+      "bytes": 6914,
+      "sha256": "c55e1e342a842e044d4993a2f8e890223352baee441ec2cb9b21bef8f0c23c27"
+    },
+    "code/kernel.py": {
+      "bytes": 5104,
+      "sha256": "c5ba57474b77ba81fb79ce03d30c7632c65c01e4ec937f69083c9b879177a9c1"
+    },
+    "code/metric.py": {
+      "bytes": 1178,
+      "sha256": "531049fdbddb909483088150c162b3c7dd41961ee5460f87144d13b2ad74d8e8"
+    },
+    "code/neighbors.py": {
+      "bytes": 1106,
+      "sha256": "4a679ccd27e92fecb1e2a63dc03396b0ee549e2ba9fc4cd237dd487cad6f61d9"
+    },
+    "code/null_view.py": {
+      "bytes": 654,
+      "sha256": "cf31cd7ec9290421dc28e078213283ecb10cf44e4337223457117eb45b181ce6"
+    },
+    "code/oof.py": {
+      "bytes": 1840,
+      "sha256": "ea25a83500abb31342b8c1df13a4d57f9ae19f990250ce94ce66f2c3a220da54"
+    },
+    "code/oof_grader.py": {
+      "bytes": 5628,
+      "sha256": "6cb762a90e9a6e0a5e18c8d9a8b2a857ab612b90efe56b8429ef40f7a82d89f7"
+    },
+    "code/pair_judge.py": {
+      "bytes": 7521,
+      "sha256": "d5755c25d17a5138b7eba6c263ab3ad4c3ce54a0479ab01f26316598967bb40e"
+    },
+    "code/phrases.py": {
+      "bytes": 8805,
+      "sha256": "24c193cbbce44a2f69e7428ab0ee0a98ffd1b481a49b926111d11ea34eef0733"
+    },
+    "code/preference.py": {
+      "bytes": 4612,
+      "sha256": "a69bd01656d61967c2c9c70fe0c9501d15e406b681dcf743c66fde07ba5dfc00"
+    },
+    "code/README.md": {
+      "bytes": 3837,
+      "sha256": "19b0ed870409642df392a2aaafbe62e07a632421980e764a81f262f2d8ec44b1"
+    },
+    "code/rebuild.py": {
+      "bytes": 3409,
+      "sha256": "def40b937eab3ee939cdf7ee6add2f1b94d644b4b4054cb4cab938bec6056d9e"
+    },
+    "code/region.py": {
+      "bytes": 2133,
+      "sha256": "8af39e353ebab77d5244a01799fcba3a213014abc2bbcc0c70ef72e87fb1a64a"
+    },
+    "code/repack.py": {
+      "bytes": 553,
+      "sha256": "f104a2467843ec9f633acdde6d579cdfed899cfd668acd1d580a5a5f19b3ec5c"
+    },
+    "code/requirements.txt": {
+      "bytes": 157,
+      "sha256": "ffee42ea430b7c0c3dcb441c3089e1c33ed0d97e9e7f7bdd0ddaa011cb196951"
+    },
+    "code/retrieval.py": {
+      "bytes": 5541,
+      "sha256": "db7d5ebca3fa67438be829c2247b9175e6ab4937ed4b149d2076bd599eb85919"
+    },
+    "code/risk.py": {
+      "bytes": 24860,
+      "sha256": "3d1baafa6414ad1289c9c4ad7dc3e2a6ba3caef3ffdae2bbf342f328a46434c3"
+    },
+    "code/roles.py": {
+      "bytes": 8988,
+      "sha256": "1b06a8e523d9a01ecca1e44e08f039dd8b75d95555343aebd4cb5d42410987ba"
+    },
+    "code/score_csv.py": {
+      "bytes": 2114,
+      "sha256": "3f4068ae89b0c0586adf4f36a194d3d232f1b8b5c7fa679f89da29868c2e1b19"
+    },
+    "code/selected_recipe.json": {
+      "bytes": 3471,
+      "sha256": "e0f9cab7de1c5483246f14a8093eedcc998d6bd10ff37403add27b2a087bfd53"
+    },
+    "code/sequence_train.py": {
+      "bytes": 5866,
+      "sha256": "51560cb441134d6923bfbc69d7d0fbd5fc0730d96546e021eb04b04df8865ef1"
+    },
+    "code/style.py": {
+      "bytes": 5858,
+      "sha256": "b1558ae626d07ab7c975816e97dbbf415ad3f5c0ec95dbc8d35ae2af284dd026"
+    },
+    "code/train.py": {
+      "bytes": 5427,
+      "sha256": "5d14ae145a406f08b6da72c946da4621f4163a15d26b07d6b05405f9454279fc"
+    },
+    "code/train_and_predict.py": {
+      "bytes": 9721,
+      "sha256": "b721e11a3ca4d7fe7131eee1b075b56afa7c63b42feac2ef916b66d5444c53de"
+    },
+    "code/training_steps.json": {
+      "bytes": 11697,
+      "sha256": "9b030788e3fb47b469595d3e57e1cc928dca9662f25b15cdc8b0f59bc036246f"
+    },
+    "code/validate.py": {
+      "bytes": 5382,
+      "sha256": "2a1a16730b69a024db3c07c146934720858cd1aca8a8f93e935e42eb2354c689"
+    },
+    "code/verifier.py": {
+      "bytes": 6558,
+      "sha256": "6748befcf6af212b8dc9cbf756872d87a49bd676f97081698da5c940c9ed84d0"
+    },
+    "code/vision.py": {
+      "bytes": 11023,
+      "sha256": "d6c6b8c90c4abe16cee9585a9d4f8adccd842bbcf061ec3c754f07e4480d4560"
+    },
+    "code/visual_memory.py": {
+      "bytes": 2307,
+      "sha256": "d88abaeaf7abc2e5f2c37e5d1ebe18980dee42f7abe57f855fe8fe57381f5c85"
+    },
+    "model/DINOv2-LICENSE.txt": {
+      "bytes": 11359,
+      "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+    },
+    "model/DINOv3-LICENSE.md": {
+      "bytes": 7503,
+      "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e"
+    },
+    "model/final_model.pt": {
+      "bytes": 182345621,
+      "sha256": "e3169bf91b073cb5becc14a6f81955aa13bbd5e9dcb1559750d3ecf57828042d"
+    },
+    "model/README.md": {
+      "bytes": 1966,
+      "sha256": "879b801077f0d310846936c50d386096474233781c52d0319342caa8dd12eab1"
+    },
+    "report.pdf": {
+      "bytes": 564015,
+      "sha256": "bb0092866a8cec40d70332692b23a6f7e31d484f331bfe38558ec5aca9c5f382"
+    },
+    "test_predictions.csv": {
+      "bytes": 159222,
+      "sha256": "709bb97d29cc5aa7c76d6d57a59bb4d397c5597e59e636063b189dccfb960346"
+    }
+  },
+  "python_syntax_checked": [
+    "adapt.py",
+    "average.py",
+    "average_v3.py",
+    "cache_view.py",
+    "caption.py",
+    "caption_distill.py",
+    "compact.py",
+    "compose.py",
+    "concepts.py",
+    "decoding.py",
+    "delta.py",
+    "denoise.py",
+    "distill.py",
+    "editor.py",
+    "end_to_end.py",
+    "ensemble_distill.py",
+    "features.py",
+    "finetune.py",
+    "focus.py",
+    "fuse.py",
+    "grader.py",
+    "joint_verify.py",
+    "kernel.py",
+    "metric.py",
+    "neighbors.py",
+    "null_view.py",
+    "oof.py",
+    "oof_grader.py",
+    "pair_judge.py",
+    "phrases.py",
+    "preference.py",
+    "rebuild.py",
+    "region.py",
+    "repack.py",
+    "retrieval.py",
+    "risk.py",
+    "roles.py",
+    "score_csv.py",
+    "sequence_train.py",
+    "style.py",
+    "train.py",
+    "train_and_predict.py",
+    "validate.py",
+    "verifier.py",
+    "vision.py",
+    "visual_memory.py"
+  ],
+  "external_imports": [
+    "PIL",
+    "huggingface_hub",
+    "numpy",
+    "safetensors",
+    "timm",
+    "torch",
+    "torchvision",
+    "transformers"
+  ],
+  "training_steps": [
+    {
+      "name": "features_base336m",
+      "module": "features",
+      "script_exists": true
+    },
+    {
+      "name": "train_base336m",
+      "module": "train",
+      "script_exists": true
+    },
+    {
+      "name": "verifier_base336m",
+      "module": "verifier",
+      "script_exists": true
+    },
+    {
+      "name": "features_region336",
+      "module": "features",
+      "script_exists": true
+    },
+    {
+      "name": "train_region336",
+      "module": "train",
+      "script_exists": true
+    },
+    {
+      "name": "verifier_region336",
+      "module": "verifier",
+      "script_exists": true
+    },
+    {
+      "name": "features_region448",
+      "module": "features",
+      "script_exists": true
+    },
+    {
+      "name": "features_v3_base384m",
+      "module": "features",
+      "script_exists": true
+    },
+    {
+      "name": "verifier_v3_base384m",
+      "module": "verifier",
+      "script_exists": true
+    },
+    {
+      "name": "joint_base",
+      "module": "end_to_end",
+      "script_exists": true
+    },
+    {
+      "name": "delta14",
+      "module": "delta",
+      "script_exists": true
+    },
+    {
+      "name": "target14_features",
+      "module": "cache_view",
+      "script_exists": true
+    },
+    {
+      "name": "verifier_target14",
+      "module": "verifier",
+      "script_exists": true
+    },
+    {
+      "name": "high_resolution",
+      "module": "end_to_end",
+      "script_exists": true
+    },
+    {
+      "name": "grader_region336",
+      "module": "grader",
+      "script_exists": true
+    },
+    {
+      "name": "concepts_region448",
+      "module": "concepts",
+      "script_exists": true
+    },
+    {
+      "name": "concepts_target14",
+      "module": "concepts",
+      "script_exists": true
+    },
+    {
+      "name": "roles_target14",
+      "module": "roles",
+      "script_exists": true
+    },
+    {
+      "name": "grader_target14",
+      "module": "grader",
+      "script_exists": true
+    },
+    {
+      "name": "sequence_region336",
+      "module": "sequence_train",
+      "script_exists": true
+    },
+    {
+      "name": "fit_fold0",
+      "module": "train",
+      "script_exists": true
+    },
+    {
+      "name": "fold0",
+      "module": "oof",
+      "script_exists": true
+    },
+    {
+      "name": "fit_fold1",
+      "module": "train",
+      "script_exists": true
+    },
+    {
+      "name": "fold1",
+      "module": "oof",
+      "script_exists": true
+    },
+    {
+      "name": "fit_fold2",
+      "module": "train",
+      "script_exists": true
+    },
+    {
+      "name": "fold2",
+      "module": "oof",
+      "script_exists": true
+    },
+    {
+      "name": "rerank_region336",
+      "module": "oof_grader",
+      "script_exists": true
+    },
+    {
+      "name": "denoise_region336",
+      "module": "denoise",
+      "script_exists": true
+    },
+    {
+      "name": "rerank_target14",
+      "module": "oof_grader",
+      "script_exists": true
+    },
+    {
+      "name": "train_v3_base384m",
+      "module": "train",
+      "script_exists": true
+    },
+    {
+      "name": "joint_v3",
+      "module": "end_to_end",
+      "script_exists": true
+    },
+    {
+      "name": "compress_v3",
+      "module": "repack",
+      "script_exists": true
+    },
+    {
+      "name": "tuned_v3_features",
+      "module": "cache_view",
+      "script_exists": true
+    },
+    {
+      "name": "verifier_v3course",
+      "module": "verifier",
+      "script_exists": true
+    },
+    {
+      "name": "concepts_v3course",
+      "module": "concepts",
+      "script_exists": true
+    },
+    {
+      "name": "roles_v3course",
+      "module": "roles",
+      "script_exists": true
+    },
+    {
+      "name": "assemble",
+      "module": "train_and_predict",
+      "script_exists": true
+    }
+  ],
+  "csv": {
+    "rows": 2625,
+    "columns": [
+      "image_id",
+      "description"
+    ],
+    "unique": 2625,
+    "exact_test_id_coverage": true,
+    "sha256": "709bb97d29cc5aa7c76d6d57a59bb4d397c5597e59e636063b189dccfb960346"
+  },
+  "model": {
+    "bytes": 182345621,
+    "under_200000000": true,
+    "sha256": "e3169bf91b073cb5becc14a6f81955aa13bbd5e9dcb1559750d3ecf57828042d"
+  },
+  "matches_prior_full_inference": {
+    "code": true,
+    "checkpoint": true
+  },
+  "reports": [
+    {
+      "path": "E:\\HKUST课程\\AI\\Introduction to AI\\AIAA2205Project\\final\\report.pdf",
+      "sha256": "8c36ed0608c1959623883e336852c20e23641db961fc4439ad5bf4bd863fbdd9",
+      "pages": 5,
+      "page_sizes": [
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ]
+      ],
+      "first_page": "Learning What to Say About an Image\nfrom One Caption per Training Example\nAIAA 2205 Project\nAbstract\nAn image can support several accurate descriptions, while the AIAA 2205 benchmark supplies one reference per image. We\ntrain word-level caption generators on 12,000 image–sentence pairs and rank their proposals using evidence about visible\nsubjects, actions, and attributes. The final system combines regional DINOv2 features and a separately adapted DINOv3\nencoder in a 182.35 MB checkpoint, within the 200 MB limit. It achieves a mean sentence-embedding cosine similarity of\n0.7436 on all 2,500 validation images. With two caption generators held fixed, adding sampled descriptions and a visual\nverifier improves validation similarity from 0.7019 to 0.7173.\n1. What the reference describes\nA single caption reflects what one writer chooses to\nmention: for a dog under a table, posture and surroundings\nare both plausible. The 10,713 distinct training captions\naverage 10.42 words. Evaluation rewards semantic\nagreement with one reference.\n2. From image patches to words\nFour caption heads propose alternatives; visual and\nlinguistic evidence determine the final caption (Figure 1).\nVisual evidence. Heads 1 and 3 share an adapted\nDINOv2-B [1] at 336 and 448 pixels. Head 2 uses frozen\nDINOv2-B for the full image and four crops. Head 4 uses\nadapted DINOv3-B [2] at 384 pixels. The full-frame view\nretains a global token and a pooled 6 × 6 patch grid (Figure\n1(a)).\nCaption generation. Each head has independent weights.\nTwo Transformer decoder layers [3] attend to the word\nprefix and 256-dimensional visual tokens to predict the\nnext word (Figure 1(d)). The vocabulary contains words\nseen at least twice in training and four special tokens.\nLearning word content. We add 2[1 − cos(g(x), b(c))] to\nnext-token cross entropy. The image prediction g(x) uses\nglobal and mean spatial features. The target b(c) is a\nnormalized word-presence vector weighted by\ntraining-corpus inverse document frequency.\nCandidate construction and selection. Beam search,\nsampling, and training-caption retrieval seed the pool. We\nretain these originals and add variants by recombining\nsubjects and predicates or replacing a word (Figure 1(b)).\nThe caption with the highest weighted score is selected\n(Figure 1(c)).\nFigure 1. Four-head image captioning. (a) Visual encoders and caption heads. (b) Candidate construction. (c) Selection on a validation\nimage. (d) Autoregressive decoding inside one head. Dashed purple arrows carry visual features to retrieval and scoring.\n(a)  Visual encoders and caption heads (b)  Candidate construction\n(d)  Inside one caption head (c)  Candidate selection\nInput image\nFour overlapping\ncrops\nDINOv2-B\nFine-tuned\nShared across sizes\nDINOv2-B\nFrozen · regional\nFull frame + 4 crops\nDINOv3-B\nFine-tuned\nThree depths\nVisual tokens Caption heads (d)\nHead 1 336 px\nHead 3 448 px\nHead 2 336 px\nHead 4 384 px\nFull frame: 1 global + 6 × 6 spatial tokens Selected visual features\nBeam search + sampling\nWidth 8 · 192 samples\nInitial candidates\nTraining\ncaptions\nCaption retrieval\nLexical top 8\nImage–text top 8\nPredicted words\nAdapted DINOv2-B · 336 px\nEdit candidates\nS1 P1 S2 P2 S1 P2\nRecombine spans · Replace words\nS: subject   P: predicate\nKeep originals\nExpanded candidate pool\nIndependent weights per head\nVisual\ntokens\n256-D projection\n+ visual positions\na blue …\nToken prefix\nToken embeddings\n+ token positions Masked self-attn. Visual cross-attn. FFN\nVisual keys and values\nTransformer decoder × 2\npt\nNext-token\ndistribution\nAppend the selected token and repeat\nIncludes the 448 px regional view\nActive scoring weights\nLikelihood 0.45\nWord match 0.5\nConsensus 1\nVisual verifier 1\nSentence fit 1\nConcept 3\nRole 0.5\nDenoising 0.35\nWeighted score\nS(c) = ∑\nk\nwk sk(c)\nSelect maximum\nSelected caption\n“a blue and yellow train is parked in front of a blue building.”",
+      "last_page": "Contribution Statement\nReferences\n[1] Maxime Oquab, Timothée Darcet, Théo Moutakanni, et al.\nDINOv2: Learning robust visual features without supervision.\nTransactions on Machine Learning Research, 2024.\n[2] Oriane Siméoni, Huy V. Vo, Maximilian Seitzer, et al. DI-\nNOv3. arXiv:2508.10104, 2025.\n[3] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszko-\nreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia\nPolosukhin. Attention is all you need. In Advances in Neural\nInformation Processing Systems, 2017.\n[4] Sanghyun Woo, Shoubhik Debnath, Ronghang Hu, Xinlei\nChen, Zhuang Liu, In So Kweon, and Saining Xie. ConvNeXt\nV2: Co-designing and scaling ConvNets with masked autoen-\ncoders. In CVPR, 2023."
+    },
+    {
+      "path": "E:\\HKUST课程\\AI\\Introduction to AI\\AIAA2205Project\\final\\Group_ID\\report.pdf",
+      "sha256": "bb0092866a8cec40d70332692b23a6f7e31d484f331bfe38558ec5aca9c5f382",
+      "pages": 5,
+      "page_sizes": [
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ]
+      ],
+      "first_page": "Learning What to Say About an Image\nfrom One Caption per Training Example\nAIAA 2205 Project\nAbstract\nAn image can support several accurate descriptions, while\nthe AIAA 2205 benchmark supplies one reference per im-\nage. We train word-level caption generators on 12,000\nimage–sentence pairs, then learn to choose among their\nproposals using agreement with visible subjects, actions,\nand attributes. Our selected system achieves a mean\nsentence-embedding cosine similarity of 0.7436 on all\n2,500 validation images. With two caption generators held\nﬁxed, adding sampled descriptions and a visual veriﬁer in-\ncreases validation similarity from 0.7019 to 0.7173. The\nﬁnal model combines regional DINOv2 features and a sep-\narately adapted DINOv3 encoder within the 200 MB check-\npoint limit.\n1. What the reference describes\nA dog lying under a table could be described by its iden-\ntity, posture, or surroundings. The course metric measures\nagreement with one writer’s choice of details by comparing\nsentence embeddings.\nThe 12,000 training images have one reference each.\nThe 10,713 distinct descriptions average 10.42 words. Re-\ncurring subject–action–location patterns help the decoder\nlearn syntax. Separate visual scorers select a description\nfor each new image (Figure 1).\n2. From image patches to words\nVisual evidence. DINOv2 provides a self-supervised im-\nage encoder [1]. We resize the full frame to a square and\nretain a global token and a pooled 6×6 patch grid. Words at-\ntend to the grid for local detail. We compare last-block fea-\ntures with concatenated, channel-normalized features from\none-third, two-thirds, and the end of the encoder.\nCaption generation. We project visual features to 256\ndimensions. Two Transformer decoder layers [3] apply\nmasked self-attention to the preﬁx and cross-attention to the\nimage. The vocabulary includes words seen at least twice\nin training and four special tokens for boundaries, padding\n(a)  Visual encoding\nInput image\nDINOv2-B\n3 caption heads\nDINOv3-B\n1 caption head\n(b)  Candidates\nGenerate and edit\n192 samples\n+ beam of 8\nRetrieve training captions\n8 lexical + 8 image–text\nmatches\n(c)  Selection\nRank complete sentences\nVisual, lexical and role evidence\n“a blue and yellow train is parked\nin front of a blue building.”\nFigure 1. From pixels to a selected caption. Four heads propose\ndescriptions. The scorer ranks generated and retrieved sentences\ntogether. The photograph and selected caption are from validation.\nand unknown words. Decoding suppresses unknown and\nrepeated start symbols and stops at the end token or length\nlimit.\nLearning content as well as syntax. Let b(c) denote\nthe binary word-presence vector for caption c, weighted\nby training-corpus inverse document frequency and nor-\nmalized to unit length. A second head pools the global\nand mean spatial tokens to predict g(x). Training adds\n2[1 − cos(g(x), b(c))] to next-token cross entropy, giving\nrare words such as vehicle names a direct learning sig-\nnal. At inference, this head retrieves training sentences and\nscores generated candidates.",
+      "last_page": "Contribution Statement\nReferences\n[1] Maxime Oquab, Timothée Darcet, Théo Moutakanni, et al.\nDINOv2: Learning robust visual features without supervision.\nTransactions on Machine Learning Research, 2024.\n[2] Oriane Siméoni, Huy V. Vo, Maximilian Seitzer, et al. DI-\nNOv3. arXiv:2508.10104, 2025.\n[3] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszko-\nreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia\nPolosukhin. Attention is all you need. In Advances in Neural\nInformation Processing Systems, 2017.\n[4] Sanghyun Woo, Shoubhik Debnath, Ronghang Hu, Xinlei\nChen, Zhuang Liu, In So Kweon, and Saining Xie. ConvNeXt\nV2: Co-designing and scaling ConvNets with masked autoen-\ncoders. In CVPR, 2023."
+    },
+    {
+      "path": "E:\\HKUST课程\\AI\\Introduction to AI\\AIAA2205Project\\final\\Group_1\\Group_1\\report.pdf",
+      "sha256": "2335ea2964b1875d2051367821721ab1fc298ac6ad6f21d4280da81b23c8cc52",
+      "pages": 5,
+      "page_sizes": [
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ],
+        [
+          0,
+          0,
+          612,
+          792
+        ]
+      ],
+      "first_page": "Choosing What to Say About an Image\nwith One Training Caption per Scene\nSenhao MA\nStudent ID\nBuwei SHENG\nStudent ID\nBokang GAO\nStudent ID\nAbstract\nWe train an image captioner on 12,000 course images with\none caption each. Four caption heads read regional or full-\nframe visual features, propose sentences, and use learned\nvisual and lexical scores to choose between them. In a com-\nparison with two ﬁxed heads, adding sampling and sentence\nveriﬁcation raises mean validation cosine from 0.7019 to\n0.7173. The selected system reaches 0.7436 across 2,500\nvalidation images and ﬁts in a 182.35 MB checkpoint. In-\nspection of individual predictions shows where the average\nhides errors in action, object count and spatial context.\n1. Which detail belongs in a caption?\nIn one validation photograph, a man in a white shirt is walk-\ning uphill with a pine cone. The model describes a man in\na white shirt standing in a ﬁeld. The shirt is correct, yet the\nverb and the missing object change the event.\nThe training split contains 10,713 distinct descriptions\nfor 12,000 photographs. The average reference has 10.42\nwords. Recurring sentence patterns make a word-level de-\ncoder practical at this scale. They also make it easy to pro-\npose ﬂuent descriptions that ﬁt many images. We therefore\ntrain components for two decisions: which words to pro-\npose while generating a sentence, and which complete de-\nscription the available visual evidence best supports.\n2. Visual evidence and caption proposals\nFrom image to tokens. A DINOv2-B or DINOv3-B im-\nage encoder supplies a global token and a pooled 6×6 patch\ngrid [1, 2]. A decoder can attend to different regions for dif-\nferent words, as in visual-attention captioning [4]. Our mul-\ntilevel views concatenate normalized features from early,\nmiddle and ﬁnal encoder depths. Their spatial locations re-\nmain aligned as channels are joined.\n(a) Full frame (b) Overlapping views\nScene layout Local detail\nGlobal token + 6 x 6 grid Four 3 x 3 tiles\nFigure 1. The regional branch sees the whole validation image and\nfour overlapping crops. Each crop spans two-thirds of the resized\nframe along each axis. The four local tiles are joined on a 6 × 6\ngrid aligned with the full-frame features.\nLocal context. Figure 1 shows how the regional branch\npreserves local detail. Each quadrant is resized to 224 pixels\nand pooled to a 3 × 3 tile. A 64-bin RGB histogram per\nspatial cell preserves color evidence alongside the learned\nfeatures. The global token retains scene context when an\nobject crosses crop boundaries.\nLearning what to name. The language model projects\nvisual features to 256 dimensions. Two Transformer de-\ncoder layers [3] use masked self-attention over the word\npreﬁx and cross-attention over the image. The 1,417-entry\ntraining vocabulary includes boundary, padding and un-\nknown tokens. An auxiliary head predicts which words oc-\ncur anywhere in the reference. Let b(c) be the normalized,\ninverse-document-frequency-weighted word-presence vec-\ntor of caption c, and let g(x) be the prediction from image\nx. The initial heads minimize\nL = Ltoken + 2[1 − cos(g(x), b(c))].\nAt inference, the predicted word vector retrieves training\ncaptions to compare with the generated proposals.",
+      "last_page": "Contribution Statement\nSenhao MA.\nBuwei SHENG.\nBokang GAO.\nReferences\n[1] Maxime Oquab, Timothée Darcet, Théo Moutakanni, et al.\nDINOv2: Learning robust visual features without supervision.\nTransactions on Machine Learning Research, 2024.\n[2] Oriane Siméoni, Huy V. Vo, Maximilian Seitzer, et al. DI-\nNOv3. arXiv:2508.10104, 2025.\n[3] Ashish Vaswani, Noam Shazeer, Niki Parmar, et al. Attention\nis all you need. In Advances in Neural Information Processing\nSystems, 2017.\n[4] Kelvin Xu, Jimmy Ba, Ryan Kiros, et al. Show, attend and\ntell: Neural image caption generation with visual attention. In\nICML, 2015."
+    }
+  ],
+  "known_blockers": [
+    "Latest report has no member names/student IDs in the author block.",
+    "Latest report Contribution Statement is empty.",
+    "Canvas group ID is inferred from existing Group_1 folder, not independently confirmed.",
+    "Current LaTeX sources build an older report; latest PDF revisions are not incorporated into corresponding LaTeX source."
+  ],
+  "reproducibility_note": "Prior full local run: Validation 0.74361837; Test 2576/2625 exact matches; residual differences are not completely attributed."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "entry_help",
+    "exit_code": 0,
+    "log": "E:\\HKUST\u8bfe\u7a0b\\AI\\Introduction to AI\\AIAA2205Project\\submission_review_20261209\\entry_help.log"
+  },
+  {
+    "name": "training_plan",
+    "exit_code": 0,
+    "log": "E:\\HKUST\u8bfe\u7a0b\\AI\\Introduction to AI\\AIAA2205Project\\submission_review_20261209\\training_plan.log"
+  },
+  {
+    "name": "scorer_help",
+    "exit_code": 0,
+    "log": "E:\\HKUST\u8bfe\u7a0b\\AI\\Introduction to AI\\AIAA2205Project\\submission_review_20261209\\scorer_help.log"
+  }
+]

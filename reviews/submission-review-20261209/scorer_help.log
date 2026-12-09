@@ -1,0 +1,9 @@
+usage: score_csv.py [-h] --data DATA --predictions PREDICTIONS
+                    [--details DETAILS] [--device DEVICE]
+
+options:
+  -h, --help            show this help message and exit
+  --data DATA
+  --predictions PREDICTIONS
+  --details DETAILS
+  --device DEVICE

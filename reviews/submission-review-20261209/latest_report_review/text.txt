@@ -1,0 +1,442 @@
+PAGE 1
+Learning What to Say About an Image
+from One Caption per Training Example
+Abstract
+An image can support several accurate descriptions, while the AIAA 2205 benchmark supplies one reference per image. We
+train word-level caption generators on 12,000 image–sentence pairs and rank their proposals using evidence about visible
+subjects, actions, and attributes. The final system combines regional DINOv2 features and a separately adapted DINOv3
+encoder in a 182.35 MB checkpoint, within the 200 MB limit. It achieves a mean sentence-embedding cosine similarity of
+0.7436 on all 2,500 validation images. With two caption generators held fixed, adding sampled descriptions and a visual
+verifier improves validation similarity from 0.7019 to 0.7173.
+1. What the reference describes
+A single caption reflects what one writer chooses to
+mention: for a dog under a table, posture and surroundings
+are both plausible. The 10,713 distinct training captions
+average 10.42 words. Evaluation rewards semantic
+agreement with one reference.
+2. From image patches to words
+Four caption heads propose alternatives; visual and
+linguistic evidence determine the final caption (Figure 1).
+Visual evidence. Heads 1 and 3 share an adapted
+DINOv2-B [1] at 336 and 448 pixels. Head 2 uses frozen
+DINOv2-B for the full image and four crops. Head 4 uses
+adapted DINOv3-B [2] at 384 pixels. The full-frame view
+retains a global token and a pooled 6 × 6 patch grid (Figure
+1(a)).
+Caption generation. Each head has independent weights.
+Two Transformer decoder layers [3] attend to the word
+prefix and 256-dimensional visual tokens to predict the
+next word (Figure 1(d)). The vocabulary contains words
+seen at least twice in training and four special tokens.
+Learning word content. We add 2[1 − cos(g(x), b(c))] to
+next-token cross entropy. The image prediction g(x) uses
+global and mean spatial features. The target b(c) is a
+normalized word-presence vector weighted by
+training-corpus inverse document frequency.
+Candidate construction and selection. Beam search,
+sampling, and training-caption retrieval seed the pool. We
+retain these originals and add variants by recombining
+subjects and predicates or replacing a word (Figure 1(b)).
+The caption with the highest weighted score is selected
+(Figure 1(c)).
+Figure 1. Four-head image captioning. (a) Visual encoders and caption heads. (b) Candidate construction. (c) Selection on a validation
+image. (d) Autoregressive decoding inside one head. Dashed purple arrows carry visual features to retrieval and scoring.
+(a)  
+Visual encoders and caption heads(b)  Candidate construction (d)  Inside one caption head
+(c)  Candidate selection Input image
+Four overlapping
+crops
+DINOv2-B
+Fine-tuned
+Shared across sizes
+DINOv2-B
+Frozen · regional
+Full frame + 4 crops
+DINOv3-B
+Fine-tuned
+Three depths
+V
+isual tokensCaption heads (d) Head 1
+336 px Head 3
+448 px Head 2
+336 px Head 4
+384 px Full frame: 1 global + 6 × 6 spatial tokens
+Selected visual features Beam sear
+ch + samplingW
+idth 8 · 192 samplesInitial candidates
+T
+rainingcaptions
+Caption r
+etrievalLexical
+top 8 Image–text
+top 8 Pr
+edicted wordsAdapted DINOv2-B · 336 px
+Edit candidates
+S
+1 P1S 2 P2S 1 P2Recombine spans · Replace words
+S: subject   P: pr
+edicateKeep originals
+Expanded candidate pool
+Independent weights per head
+V
+isualtokens
+256-D pr ojection+ visual positions a
+blue … T
+oken prefixT
+oken embeddings+ token positions
+Masked self-attn. V isualcr oss-attn.FFN 
+V
+isual keys and valuesT
+ransformer decoder × 2
+ptNext-token
+distribution
+Append the selected token and r
+epeatIncludes the 448 px r
+egional viewActive scoring weights
+Likelihood
+0.45 W
+ord match0.5 Consensus
+1 V
+isual verifier1 Sentence fit
+1 Concept
+3 Role
+0.5 Denoising
+0.35 W
+eighted score
+S(c) = ∑
+k
+wk sk(c)Select maximum
+Selected caption
+“a blue and yellow train is parked in fr
+ont of a blue building.”
+Senhao MA
+Student ID 50034001
+Bokang GAO
+Student ID 50035017
+Buwei SHENG
+Student ID 50034130
+
+PAGE 2
+3. Experimental setup
+Split discipline. We ﬁt parameters on 12,000 training im-
+ages and their descriptions. Validation scores use the ﬁxed
+set of 2,500 labeled images. The ﬁnal prediction ﬁle covers
+2,625 images whose references are held by the instructor.
+The train and validation images have separate ID names-
+paces. Before computing any mean we match image IDs,
+reject duplicate rows, and verify complete reference cov-
+erage. For inference every image passes through the same
+rule, including images on which the candidate scorers dis-
+agree.
+Ofﬁcial metric. The supplied all-MiniLM-L6-v2 evalua-
+tor tokenizes to at most 64 tokens. We mean-pool the last
+hidden states using the attention mask and normalize the
+384-dimensional outputs. For image i with prediction pi,
+reference ri, and normalized text embedding e, the reported
+score is
+S = 1 2500 ∑ i e(pi)⊤e(ri).
+The evaluator is frozen and used to compare validation out-
+puts. Text representations used inside the submitted gener-
+ator and its scorers are learned from course training pairs.
+Training the initial heads. We lowercase and tokenize
+the sentences, keep apostrophes inside words, and retain
+hyphens. Teacher forcing uses a label-smoothing coefﬁ-
+cient of 0.05. We use AdamW, a two-epoch learning-rate
+warm-up, cosine decay from 0.0013, a batch of 256, and
+gradient-norm clipping at 2. The initial comparison holds
+decoder width and depth ﬁxed and varies encoder size and
+input resolution. Feature caching lets every epoch reuse the
+visual forward pass. Later training includes horizontal ﬂips
+except for captions containing a directional word. Random
+ﬂips are applied only to training examples during ﬁtting.
+Spatial details. In an additional view we encode four
+overlapping image quadrants and append local features to
+the full-frame grid. Each quadrant spans two-thirds of the
+image width and height. We resample it to 224 pixels, pool
+its spatial map into a 3 × 3 tile, and join the four tiles. A
+64-bin RGB histogram per cell gives the decoder access to
+colors that an image representation can suppress. Whole-
+frame features remain available for objects crossing crop
+boundaries.
+Visual adaptation. We compare frozen features with two
+levels of adaptation. Low-rank updates in the last three vi-
+sual blocks allow the caption losses to change attention and
+feed-forward layers. Joint training updates the complete
+backbone and the decoder using resized crops, occasional
+ﬂips, and mild photometric augmentation. Learning rates
+decrease toward the earliest visual blocks. An auxiliary im-
+age embedding predicts the semantic representation of the
+training caption from a course-trained text encoder. The
+evaluation encoder plays no role in this auxiliary objective.
+Candidate selection. A beam uses averaged next-token
+log probabilities and a length penalty. An image-
+conditioned lexical vector also retrieves sentences from the
+training caption bank. In the larger search, sampling adds
+ways to describe the same scene. A visual veriﬁer learns
+from paired training images and captions with hard nega-
+tives. A separate compatibility model learns graded agree-
+ment between alternative training sentences and a reference.
+Subject, action, color, and count tags supply a complemen-
+tary measure of which claims an image supports. We select
+the search conﬁguration by the mean cosine across the com-
+plete validation split.
+The two image backbones. We tune the DINOv2 base
+encoder at 336 pixels and a DINOv3 base encoder [2] at
+384 pixels, each for 20 epochs. We retain epochs 14 and 20,
+respectively. Regional features at 336 and 448 pixels share
+a frozen DINOv2 base and supply evidence for captioning
+and attribute prediction. To store both versions of DINOv2,
+we save its base matrices at six bits and the learned changes
+at two bits per weight, in blocks of 64. The independent
+DINOv3 matrices use four-bit storage. The main decoder
+and veriﬁer matrices use eight-bit storage.
+Final decoding settings. One further caption head comes
+from epoch 12 of a 24-epoch 448-pixel continuation. At
+inference it reads the shared adapted DINOv2 encoder at
+higher resolution. For each image, the selected search re-
+tains a beam of 8, samples 192 descriptions, and retrieves
+eight training sentences by predicted word content and eight
+by image–text similarity. The samples include individual-
+head draws and draws from the ensemble. We also form al-
+ternatives by recombining subjects and predicates or chang-
+ing a word with a course-trained masked-word model. The
+ﬁnal score weights per-token log likelihood by 0.45, image–
+word agreement by 0.5, word consensus by 1, visual veriﬁ-
+cation by 1, graded matching by 1, concept agreement by 3,
+role agreement by 0.5, and denoising by 0.35.
+Storage and execution. All pretrained visual weights
+needed at inference are included in the checkpoint. Weight
+scales accompany quantized arrays, and ﬂoating-point ma-
+trices are restored for computation. Comparing models af-
+ter encoding with their serialized weights accounts for com-
+pression error. The environment ﬁle and reproduction com-
+mands specify how to rebuild features, ﬁt the course-trained
+components, and run the submitted checkpoint ofﬂine.
+
+PAGE 3
+4. Validation results
+Table 1. Main results and ﬁxed-head comparison. Cosine is
+averaged over the same 2,500 validation images. The gain in each
+block is relative to its baseline and uses unrounded scores where
+available. The oversize ensemble is a development result.
+Conﬁguration Cosine Gain
+System comparison
+Shared encoder, three resolutions 0.6988 –
+Oversize ensemble (> 200 MB) 0.7448 –
+Final checkpoint (182.35 MB) 0.7436 +0.0447
+Same two caption heads
+Beam search 0.7019 –
+Sampling and visual veriﬁcation 0.7173 +0.0154
+0.0 0.2 0.4 0.6 0.8 1.0
+Cosine threshold
+0
+25
+50
+75
+100
+Images at or above (%)
+Median 0.762
+Three resolutions
+Final checkpoint
+Figure 2. Distribution of validation scores. Each curve shows the
+fraction of the same 2,500 images at or above a cosine threshold.
+Dotted guides mark the ﬁnal model’s median.
+Table 2. Encoder resolution and reranking. Mean cosine on
+2,500 validation images. The ﬁrst four rows use epoch 32, beam
+width ﬁve, and lexical weight two. The shared model uses epochs
+24/32/24 and lexical weight one. Parentheses give the difference
+between displayed means.
+Validation cosine
+Visual encoder and input Beam Reranked
+DINOv2-S, 336 px 0.6686 0.6766 (+0.0080)
+DINOv2-B, 224 px 0.6687 0.6808 (+0.0121)
+DINOv2-B, 336 px 0.6832 0.6900 (+0.0068)
+DINOv2-B, 448 px 0.6782 0.6854 (+0.0072)
+Shared B, three resolutions 0.6958 0.6988 (+0.0030)
+Table 2 tests a simple scaling assumption. With the base
+encoder, increasing the input from 224 to 336 pixels im-
+proves both decoding rules. Increasing it again to 448 pixels
+gives back part of that gain. All three runs pool the scene to
+a 6 × 6 grid and use different decoder initializations.
+At 336 pixels, lexical retrieval alone scores 0.6006, beam
+search reaches 0.6832, and combining generated and re-
+trieved candidates reaches 0.6900. A retrieved sentence can
+match the subject yet describe the wrong attributes or back-
+ground.
+Where the gain came from. With the same two cap-
+tion heads, moving from a beam to a larger candidate set
+with veriﬁcation improves the mean by 0.0154. Table 1
+also compares the ﬁnal checkpoint with the three-resolution
+model.
+We also tried a ConvNeXt V2 image encoder [4]. Its
+base model with multilevel spatial grids reached 0.6767 un-
+der lexical reranking. The oversize ensemble scores 0.7448.
+The selected checkpoint scores 0.7436 at 182.35 MB. The
+paired mean rises by 0.0447, and 50.8% of individual scores
+increase by more than 10−5.
+< 0.50
+453
+[0.50, 0.75)
+918
+≥ 0.75
+1,129
+< 0.50
+269
+[0.50, 0.75)
+922
+≥ 0.75
+1,309
+Three resolutions Final checkpoint
+Higher band  498 Same band  1,826 Lower band  176
+Figure 3. Movement across validation score bands. Each image
+contributes one transition at the 0.50 and 0.75 cutoffs. Ribbon
+widths show image counts.
+Variation across images. In Figure 3, 226 of the 453 im-
+ages initially below 0.50 reach that threshold, and 42 im-
+ages newly fall below it. Figure 2 shows why the mean
+does not describe a typical failure. The 10th percentile is
+0.488, the median is 0.762, and the 90th percentile is 0.989.
+Identical lowercased strings occur for 215 images. At the
+other end, 10.8% of images score below 0.5. These are
+empirical summaries of the split used to choose the con-
+ﬁguration. The instructor announced an approximate base-
+line of Q = 0.30. The 15-point performance band requires
+(P − Q)/(1 − Q) > 0.50, or P > (1 + Q)/2. This gives
+an estimated test threshold of 0.65. Substituting our vali-
+dation mean gives a projected improvement of 63.4%. The
+actual band depends on the hidden test similarity P and the
+instructor’s exact baseline.
+
+PAGE 4
+5. What the model gets right and wrong
+0
+.05 .10 
+Δ mean cosineRefer
+ence groupn Final Pair ed gainSubject terms
+Refer
+ence lengthHuman
+1,203 0.712 Animal
+618 0.777 V
+ehicle369 0.789 ≤7 words
+335 0.757 8–1
+1 words1,469 0.759 12–15 words
+550 0.715 ≥16 words
+146 0.671 
+Figure 5. Final scores and paired gains by reference group.
+Whiskers show 95% percentile intervals from 5,000 paired im-
+age resamples within each group, conditional on the ﬁtted models.
+Subject groups can overlap.
+Subjects and speciﬁcity. Figure 5 assigns subject groups
+by exact terms in the reference. A person in the photograph
+counts toward the human group only when the writer men-
+tions them.
+Vehicle and animal references score higher on average
+than human references. Several people in a scene can
+supply plausible subjects for the ﬁrst noun phrase. Even
+when the subject is correct, confusing an action or omitting
+a held object can lower the score, as in Figure 4a.
+Description length. The selected model averages 10.49
+words. Short references have higher mean similarity, while
+references of sixteen words or more score lower. Longer
+references can combine an activity, an object, and a loca-
+tion. A caption may describe two of the three correctly
+and still miss what distinguishes the photograph. Length
+and scene complexity can co-vary, so the comparison can-
+not isolate a causal length penalty.
+Selection and reproducibility. We repeatedly used this
+validation split for checkpoint and decoding choices. The ﬁ-
+nal mean is a development result and may be optimistic for
+new images. The artifact contains the model components
+and search settings that generated the test CSV. At predic-
+tion time each description uses the current input image, the
+serialized model, and the training-derived vocabulary and
+caption bank.
+6. Conclusion
+Rank
+Cosine
+Output
+Reference
+(a) Action and object
+10th percentile
+0.488
+a man in a white t - shirt is standing in
+a field.
+a man in a white t - shirt is walking up
+a hill with a pine cone in his hand.
+(b) Different emphasis
+50th percentile
+0.762
+a person on a bike is jumping through
+the woods.
+a person on a bike is jumping through
+the air.
+(c) Extra attribute
+90th percentile
+0.989
+a blue and yellow train is parked in
+front of a blue building.
+a blue and yellow train is parked in
+front of a building.
+Figure 4. Validation examples at three percentiles. Scores and verbatim captions are from independent inference. Percentiles are rounded
+ranks among 2,500 scores. Colored phrases highlight the differences discussed below.
+Figure 4 illustrates errors and differences in emphasis. In
+(a), the model identifies the white T-shirt but changes
+walking uphill to standing and omits the pine cone. In (b),
+both captions describe a cyclist jumping. The reference
+emphasizes being airborne; the model emphasizes the
+woods. Both fit the image, showing that reference
+similarity is not identical to visual correctness. In (c), the
+model adds a color for the building.
+A frozen image encoder and a small language decoder
+provide a workable starting point for the one-caption
+regime. The clearest gain in the matched comparison
+comes from deciding among several plausible sentences
+after they are complete. The final system reaches 0.7436
+validation cosine. Remaining differences involve choices
+of action, relation, and descriptive emphasis, especially in
+longer human-centered references.
+
+PAGE 5
+Contribution Statement
+Senhao MA. Initiated the project: surveyed the course
+requirements and the captioning literature, built the base
+model architecture and training algorithm, set up the
+pretrained image backbones, prepared the training data,
+and ran the first full training runs. He then iterated on the
+architecture and optimisation recipe against validation
+performance, raising mean validation similarity from 0.54
+to 0.695. In the final stage he carried out the
+code-execution and reproducibility checks of the submitted
+system.
+Bokang GAO. Took over the project at a validation
+similarity of 0.695 and provided the server compute that
+relieved the limited local hardware, which allowed the later
+experiments to run at scale. He continued to revise the
+model algorithm and architecture in successive iterations,
+raising the mean validation similarity to the reported
+0.7436. In the writing stage he produced the first version of
+the report to the required structure and revised the figures it
+contains.
+Buwei SHENG. Contributed most of the ideas for
+improving the model during the training stage, which
+guided the architecture and decoding changes that were
+tested in the experiments. For the report he checked the
+content and figures of the first draft, designed the overall
+pipeline figure, reorganised the structure of the paper, and
+polished the language across several revision rounds,
+producing the final version of the report.
+Contribution Statement
+References
+[1] Maxime Oquab, Timothée Darcet, Théo Moutakanni, et al.
+DINOv2: Learning robust visual features without supervision.
+Transactions on Machine Learning Research, 2024.
+[2] Oriane Siméoni, Huy V. Vo, Maximilian Seitzer, et al. DI-
+NOv3. arXiv:2508.10104, 2025.
+[3] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszko-
+reit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia
+Polosukhin. Attention is all you need. In Advances in Neural
+Information Processing Systems, 2017.
+[4] Sanghyun Woo, Shoubhik Debnath, Ronghang Hu, Xinlei
+Chen, Zhuang Liu, In So Kweon, and Saining Xie. ConvNeXt
+V2: Co-designing and scaling ConvNets with masked autoen-
+coders. In CVPR, 2023.

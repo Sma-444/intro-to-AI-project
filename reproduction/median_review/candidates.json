@@ -1,0 +1,194 @@
+[
+  {
+    "image_id": "validation_00843",
+    "reference": "a person on a bike is jumping through the air.",
+    "prediction": "a person on a bike is jumping through the woods.",
+    "cosine": "0.7620233297348022",
+    "rank": 1250,
+    "percentile": 49.97999199679872
+  },
+  {
+    "image_id": "validation_00220",
+    "reference": "two dogs and a cat laying on a couch.",
+    "prediction": "a dog and a cat are laying on a blanket.",
+    "cosine": "0.762100338935852",
+    "rank": 1251,
+    "percentile": 50.02000800320128
+  },
+  {
+    "image_id": "validation_02292",
+    "reference": "a closeup of a toucan bird.",
+    "prediction": "a closeup of a yellow and black and white bird.",
+    "cosine": "0.7619011402130127",
+    "rank": 1249,
+    "percentile": 49.93997599039616
+  },
+  {
+    "image_id": "validation_00866",
+    "reference": "three people sit at a table with bottles of alcohol.",
+    "prediction": "a group of people are sitting at a table with bottles of wine.",
+    "cosine": "0.7623222470283508",
+    "rank": 1252,
+    "percentile": 50.06002400960384
+  },
+  {
+    "image_id": "validation_02319",
+    "reference": "a man in a striped shirt is looking at a computer screen.",
+    "prediction": "a man in a striped shirt is standing in front of a laptop computer.",
+    "cosine": "0.7615197896957397",
+    "rank": 1248,
+    "percentile": 49.8999599839936
+  },
+  {
+    "image_id": "validation_01400",
+    "reference": "a sheep is standing in a fenced in area.",
+    "prediction": "a sheep is standing in a pen.",
+    "cosine": "0.7623240947723389",
+    "rank": 1253,
+    "percentile": 50.1000400160064
+  },
+  {
+    "image_id": "validation_01532",
+    "reference": "a woman in a red shirt is sitting on a boat in the water.",
+    "prediction": "a woman sits on a boat on the bank of a lake.",
+    "cosine": "0.7614601850509644",
+    "rank": 1247,
+    "percentile": 49.85994397759104
+  },
+  {
+    "image_id": "validation_00058",
+    "reference": "a plane is sitting on the tarmacl at dusk.",
+    "prediction": "a plane is parked on the tarmacl at sunset.",
+    "cosine": "0.7626385688781738",
+    "rank": 1254,
+    "percentile": 50.14005602240896
+  },
+  {
+    "image_id": "validation_02103",
+    "reference": "a woman in a blue shirt is riding a white horse over a hurdle.",
+    "prediction": "a man in a blue shirt is riding a white horse over a hurdle.",
+    "cosine": "0.7609982490539551",
+    "rank": 1246,
+    "percentile": 49.81992797118848
+  },
+  {
+    "image_id": "validation_01172",
+    "reference": "a desk with a laptop and a computer monitor.",
+    "prediction": "a computer monitor and a chair in front of a wall.",
+    "cosine": "0.7627193927764893",
+    "rank": 1255,
+    "percentile": 50.18007202881152
+  },
+  {
+    "image_id": "validation_02197",
+    "reference": "a black cat is playing with a red toothbrush.",
+    "prediction": "a black cat is playing with a red cat.",
+    "cosine": "0.7608957290649414",
+    "rank": 1245,
+    "percentile": 49.77991196478592
+  },
+  {
+    "image_id": "validation_00151",
+    "reference": "a boat with an american flag is docked at a dock.",
+    "prediction": "a boat is docked in the water with a dock in the background.",
+    "cosine": "0.7629189491271973",
+    "rank": 1256,
+    "percentile": 50.22008803521408
+  },
+  {
+    "image_id": "validation_00563",
+    "reference": "a woman in a red tank top is on a boat with a lighthouse in the background.",
+    "prediction": "a woman in a tank top is standing on a boat.",
+    "cosine": "0.7608588933944702",
+    "rank": 1244,
+    "percentile": 49.73989595838335
+  },
+  {
+    "image_id": "validation_01746",
+    "reference": "two brown and white cows are standing in a wooded area.",
+    "prediction": "a brown and white cow is standing in the grass.",
+    "cosine": "0.7630520462989807",
+    "rank": 1257,
+    "percentile": 50.26010404161665
+  },
+  {
+    "image_id": "validation_01778",
+    "reference": "a black and white mini car is driving down the road.",
+    "prediction": "a black car is driving down the road.",
+    "cosine": "0.7608286142349243",
+    "rank": 1243,
+    "percentile": 49.69987995198079
+  },
+  {
+    "image_id": "validation_00259",
+    "reference": "three women are sitting on a couch.",
+    "prediction": "two women are sitting on a couch.",
+    "cosine": "0.7631226181983948",
+    "rank": 1258,
+    "percentile": 50.30012004801921
+  },
+  {
+    "image_id": "validation_02421",
+    "reference": "a spotted cat is sitting on someone's feet.",
+    "prediction": "a cat is laying on a person's feet.",
+    "cosine": "0.7604767084121704",
+    "rank": 1242,
+    "percentile": 49.65986394557823
+  },
+  {
+    "image_id": "validation_02430",
+    "reference": "a black and red plane is flying through the air with a black cloud in the background.",
+    "prediction": "a plane is flying through the air.",
+    "cosine": "0.7631788849830627",
+    "rank": 1259,
+    "percentile": 50.34013605442177
+  },
+  {
+    "image_id": "validation_00047",
+    "reference": "a man in an orange shirt is sleeping on a couch with a red cup in his mouth.",
+    "prediction": "a man in a shirt is sitting on a couch with a red cup in his mouth.",
+    "cosine": "0.7603704929351807",
+    "rank": 1241,
+    "percentile": 49.61984793917567
+  },
+  {
+    "image_id": "validation_01727",
+    "reference": "a grey cat with yellow eyes.",
+    "prediction": "a grey cat with green eyes is looking at the camera.",
+    "cosine": "0.7632131576538086",
+    "rank": 1260,
+    "percentile": 50.38015206082433
+  },
+  {
+    "image_id": "validation_02328",
+    "reference": "a small white dog with a blue collar stands in front of a metal cage.",
+    "prediction": "a small white dog is sitting in a cage.",
+    "cosine": "0.7603206634521484",
+    "rank": 1240,
+    "percentile": 49.57983193277311
+  },
+  {
+    "image_id": "validation_01494",
+    "reference": "a purple motorcycle is parked on the grass.",
+    "prediction": "a motorbike is parked on the grass.",
+    "cosine": "0.7634104490280151",
+    "rank": 1261,
+    "percentile": 50.42016806722689
+  },
+  {
+    "image_id": "validation_02015",
+    "reference": "a living room with a couch and a lamp.",
+    "prediction": "a living room with a couch chair and a red wall.",
+    "cosine": "0.7597615718841553",
+    "rank": 1239,
+    "percentile": 49.53981592637055
+  },
+  {
+    "image_id": "validation_01620",
+    "reference": "a woman is playing pool.",
+    "prediction": "a girl is playing with a pool.",
+    "cosine": "0.7637596726417542",
+    "rank": 1262,
+    "percentile": 50.46018407362945
+  }
+]
