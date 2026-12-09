@@ -1,0 +1,21 @@
+Hashed 3000/17539 files
+Hashed 6000/17539 files
+Hashed 9000/17539 files
+Hashed 12000/17539 files
+Hashed 15000/17539 files
+Archived 3000/17540 files
+Archived 6000/17540 files
+Archived 9000/17540 files
+Archived 12000/17540 files
+Archived 15000/17540 files
+{
+  "archive": "��Ŀ����������.zip",
+  "archive_bytes": 7623693825,
+  "archive_sha256": "2f86560319903fbfb0e37a875ae01b0a58ede98e7d34dbf14c19d3674500e447",
+  "files_in_archive": 17540,
+  "payload_bytes": 7627974205,
+  "source_files_matched": 17471,
+  "crc_all_entries_ok": true,
+  "best_model_archive_sha256": "9f8cbab63c8c012d78273a796c06906969ba0eaac391969b18a66e6afaa2c595",
+  "note": "ZIP64 archive; excludes itself and generated pack log/report. Original project unchanged."
+}

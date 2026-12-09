@@ -1,0 +1,34 @@
+W1125 13:07:20.032000 37580 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Transformer trial: 1417 tokens, 27,895,817 parameters
+epoch 01/1 step 1/1 loss=1.0588
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2334.59it/s]
+epoch 01: similarity=0.795066, best=0.795066, minutes=0.06, peak=1.02 GB
+{"best_validation_similarity": 0.7950655221939087, "epochs_completed": 1, "checkpoint_bytes": 111733328, "decode_policy": "beam3", "length_alpha": 0.6, "seed": 2206}
+Saved run already completed its training budget or early stopping
+{
+  "scope": "handoff correctness only; 24 training images, 8 validation images; not an optimization result",
+  "image_counts": {
+    "Training": 12000,
+    "Validation": 2500,
+    "Test": 2625
+  },
+  "original_code_unchanged": true,
+  "best_model": {
+    "bytes": 111731457,
+    "sha256": "9f8cbab63c8c012d78273a796c06906969ba0eaac391969b18a66e6afaa2c595",
+    "score": 0.6905744671821594
+  },
+  "verified_prediction_files_match": true,
+  "warm_start_checks": [
+    "strict initialization and vocabulary/config match",
+    "one real AMP optimizer update",
+    "frozen patch projection unchanged",
+    "source hash recorded",
+    "new LR applied",
+    "checkpoint save/load",
+    "completed-budget resume loads state and exits"
+  ],
+  "scope_limit": "Resume across an interrupted mid-budget epoch and Linux/GPU portability not tested; 8-epoch recipe not run."
+}

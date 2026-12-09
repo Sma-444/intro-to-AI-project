@@ -1,0 +1,387 @@
+[
+  {
+    "run": "convnext_tiny_attn_v1",
+    "score_on_reload": 0.5708013772964478,
+    "epoch": 11,
+    "result": {},
+    "verification": {
+      "epoch": 11,
+      "architecture": "convnext_tiny_spatial_additive_attention_lstm",
+      "checkpoint_bytes": 134909179,
+      "validation_rows": 2500,
+      "score_on_reload": 0.5708013772964478,
+      "score_recorded": 0.5708175301551819,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.04192537729644774,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": -0.0071756839752197266
+    }
+  },
+  {
+    "run": "decoding_aoa_v1",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {
+      "rows": 2500,
+      "cli_predictions_exact_match": true,
+      "score": 0.5869023203849792
+    }
+  },
+  {
+    "run": "dinov2_preflight",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {}
+  },
+  {
+    "run": "dinov2_preflight_size336",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {}
+  },
+  {
+    "run": "dinov2_preflight_size336_decoder4",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {}
+  },
+  {
+    "run": "dinov2_preflight_tail4",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {}
+  },
+  {
+    "run": "dinov2_transformer_336_decoder2_seed2206",
+    "score_on_reload": 0.6859897971153259,
+    "epoch": 12,
+    "result": {
+      "best_validation_similarity": 0.6859897971153259,
+      "epochs_completed": 16,
+      "checkpoint_bytes": 103290825,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2206
+    },
+    "verification": {
+      "epoch": 12,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decoder_layers": 2,
+      "cudnn_benchmark": true,
+      "decode_policy": "beam3",
+      "preprocessing": "scaled_centercrop",
+      "image_size": 336,
+      "checkpoint_bytes": 103290825,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6859897971153259,
+      "score_recorded": 0.6859897971153259,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.15711379711532591,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.10801273584365845,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.10354691743850708,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.09908747673034668
+    }
+  },
+  {
+    "run": "dinov2_transformer_336_decoder4_avg_v1",
+    "score_on_reload": 0.6890121102333069,
+    "epoch": null,
+    "result": {},
+    "verification": {
+      "epoch": null,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decoder_layers": 4,
+      "cudnn_benchmark": true,
+      "decode_policy": "beam3",
+      "preprocessing": "scaled_centercrop",
+      "image_size": 336,
+      "checkpoint_bytes": 111713473,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6890121102333069,
+      "score_recorded": null,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.16013611023330687,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.1110350489616394,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.10656923055648804,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.10210978984832764
+    }
+  },
+  {
+    "run": "dinov2_transformer_336_decoder4_seed2206",
+    "score_on_reload": 0.6905744671821594,
+    "epoch": 12,
+    "result": {
+      "best_validation_similarity": 0.6905744671821594,
+      "epochs_completed": 16,
+      "checkpoint_bytes": 111731457,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2206
+    },
+    "verification": {
+      "epoch": 12,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decoder_layers": 4,
+      "cudnn_benchmark": true,
+      "decode_policy": "beam3",
+      "preprocessing": "scaled_centercrop",
+      "image_size": 336,
+      "checkpoint_bytes": 111731457,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6905744671821594,
+      "score_recorded": 0.6905744671821594,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.1616984671821594,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.11259740591049194,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.10813158750534058,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.10367214679718018
+    }
+  },
+  {
+    "run": "dinov2_transformer_336_decoder4_v1",
+    "score_on_reload": 0.6893803477287292,
+    "epoch": 13,
+    "result": {
+      "best_validation_similarity": 0.6893803477287292,
+      "epochs_completed": 16,
+      "checkpoint_bytes": 111731457,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2205
+    },
+    "verification": {
+      "epoch": 13,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decoder_layers": 4,
+      "cudnn_benchmark": true,
+      "decode_policy": "beam3",
+      "preprocessing": "scaled_centercrop",
+      "image_size": 336,
+      "checkpoint_bytes": 111731457,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6893803477287292,
+      "score_recorded": 0.6893803477287292,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.16050434772872924,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.11140328645706177,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.1069374680519104,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.10247802734375
+    }
+  },
+  {
+    "run": "dinov2_transformer_336_v1",
+    "score_on_reload": 0.6862614750862122,
+    "epoch": 15,
+    "result": {
+      "best_validation_similarity": 0.6862614750862122,
+      "epochs_completed": 16,
+      "checkpoint_bytes": 103290761,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2205
+    },
+    "verification": {
+      "epoch": 15,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decoder_layers": 2,
+      "decode_policy": "beam3",
+      "preprocessing": "scaled_centercrop",
+      "image_size": 336,
+      "checkpoint_bytes": 103290761,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6862614750862122,
+      "score_recorded": 0.6862614750862122,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.15738547508621215,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.10828441381454468,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.10381859540939331,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.09935915470123291
+    }
+  },
+  {
+    "run": "dinov2_transformer_tail4_v1",
+    "score_on_reload": 0.6743442416191101,
+    "epoch": 14,
+    "result": {
+      "best_validation_similarity": 0.6743442416191101,
+      "epochs_completed": 16,
+      "checkpoint_bytes": 103290761,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2205
+    },
+    "verification": {
+      "epoch": 14,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decode_policy": "beam3",
+      "preprocessing": "resize256_centercrop224",
+      "image_size": 224,
+      "checkpoint_bytes": 103290761,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6743442416191101,
+      "score_recorded": 0.6743442416191101,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.1454682416191101,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.09636718034744263,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.09190136194229126,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.08744192123413086
+    }
+  },
+  {
+    "run": "dinov2_transformer_v1",
+    "score_on_reload": 0.6759673357009888,
+    "epoch": 11,
+    "result": {
+      "best_validation_similarity": 0.6759673357009888,
+      "epochs_completed": 15,
+      "checkpoint_bytes": 103290761,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2205
+    },
+    "verification": {
+      "epoch": 11,
+      "architecture": "dinov2_small_spatial_transformer",
+      "decode_policy": "beam3",
+      "preprocessing": "resize256_centercrop224",
+      "image_size": 224,
+      "checkpoint_bytes": 103290761,
+      "validation_rows": 2500,
+      "score_on_reload": 0.6759673357009888,
+      "score_recorded": 0.6759673357009888,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.14709133570098876,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.09799027442932129,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.09352445602416992,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.08906501531600952
+    }
+  },
+  {
+    "run": "resnet18_attn_lstm",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {}
+  },
+  {
+    "run": "resnet50_aoa_letterbox224_v1",
+    "score_on_reload": 0.5765129923820496,
+    "epoch": 9,
+    "result": {},
+    "verification": {
+      "epoch": 9,
+      "architecture": "resnet50_spatial_aoa_attention_lstm",
+      "preprocessing": "letterbox",
+      "image_size": 224,
+      "checkpoint_bytes": 124741979,
+      "validation_rows": 2500,
+      "score_on_reload": 0.5765129923820496,
+      "score_recorded": 0.5759313106536865,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.04763699238204955,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": -0.00146406888961792,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": -0.005929887294769287
+    }
+  },
+  {
+    "run": "resnet50_aoa_v1",
+    "score_on_reload": 0.5824428796768188,
+    "epoch": 11,
+    "result": {},
+    "verification": {
+      "epoch": 11,
+      "architecture": "resnet50_spatial_aoa_attention_lstm",
+      "checkpoint_bytes": 124741979,
+      "validation_rows": 2500,
+      "score_on_reload": 0.5824428796768188,
+      "score_recorded": 0.5823262929916382,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.053566879676818835,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.004465818405151367
+    }
+  },
+  {
+    "run": "resnet50_attn_lstm_v1",
+    "score_on_reload": 0.5779770612716675,
+    "epoch": 7,
+    "result": {},
+    "verification": {
+      "epoch": 7,
+      "architecture": "resnet50_spatial_additive_attention_lstm",
+      "checkpoint_bytes": 120542243,
+      "validation_rows": 2500,
+      "score_on_reload": 0.5779770612716675,
+      "score_recorded": 0.5779203176498413,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.04910106127166747
+    }
+  },
+  {
+    "run": "resnet50_transformer_v1",
+    "score_on_reload": 0.595902144908905,
+    "epoch": 11,
+    "result": {
+      "best_validation_similarity": 0.596045970916748,
+      "epochs_completed": 15,
+      "checkpoint_bytes": 111032331,
+      "decode_policy": "beam3",
+      "length_alpha": 0.6,
+      "seed": 2205
+    },
+    "verification": {
+      "epoch": 11,
+      "architecture": "resnet50_spatial_transformer",
+      "decode_policy": "beam3",
+      "preprocessing": "resize256_centercrop224",
+      "image_size": 224,
+      "checkpoint_bytes": 111032331,
+      "validation_rows": 2500,
+      "score_on_reload": 0.595902144908905,
+      "score_recorded": 0.596045970916748,
+      "baseline_resnet18_score": 0.528876,
+      "difference_vs_baseline": 0.06702614490890502,
+      "baseline_resnet50_score": 0.5779770612716675,
+      "difference_vs_resnet50": 0.01792508363723755,
+      "baseline_aoa_score": 0.5824428796768188,
+      "difference_vs_aoa": 0.013459265232086182,
+      "best_aoa_beam_score": 0.5869023203849792,
+      "difference_vs_aoa_beam": 0.008999824523925781
+    }
+  },
+  {
+    "run": "transformer_preflight",
+    "score_on_reload": null,
+    "epoch": null,
+    "result": {},
+    "verification": {}
+  }
+]
